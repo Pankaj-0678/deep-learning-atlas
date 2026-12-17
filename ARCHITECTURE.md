@@ -15,6 +15,10 @@
 - `components/labs/catalog.ts` holds the numbered lab registry. Register the component in `components/labs/index.tsx` and associate lesson IDs in `scripts/prepare.mjs`. A reset remounts the experiment. Put numerical functions in testable modules and use shared controls and scrollable tables. Keep column and row conventions explicit.
 - Project metadata lives in `scripts/{beginner,intermediate,transformers,advanced}.mjs`. Each project ID maps to one script in `implementations/projects/`. Notebook code cells come from those scripts. Auditing notebook source equivalence and compilation leaves runtime behavior to separate tests.
 
+## Site paths and releases
+
+Next Link handles the configured base path. For raw file URLs, including downloads and workers, use `sitePath` from `lib/site.ts`. The Markdown parser prefixes local lesson links during preparation. Build and audit in the same environment with `NEXT_PUBLIC_BASE_PATH=/deep-learning-atlas` for GitHub Pages. The default build uses an empty prefix. The static export includes `.nojekyll` to retain Next.js assets. The separate `scripts/pages.mjs` command prepares a local deployment commit with only the required runtime assets and leaves publication to an explicit Git push.
+
 ## Python and guided lines
 
 `components/Code.tsx` sends only browser-compatible Python and NumPy examples to a fresh module worker. The reader terminates it on cancellation, reset, tab change, unmount or timeout at 30 seconds. `public/python-worker.js` limits printed output to 12,000 characters. PyTorch and TensorFlow downloads require local execution.

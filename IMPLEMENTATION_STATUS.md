@@ -1,6 +1,12 @@
 # Implementation status
 
-Local snapshot on 17 December 2026. The original working tree had no Git commit, 46 lessons, 30 projects and 22 lab registrations. The previous status, next-task list, curriculum guide and architecture record were absent. The starting priorities came from the brief, roadmap and inspection of the actual code. The starting Python suite passed 89 tests.
+Snapshot on 17 December 2026. The original working tree had no Git commit, 46 lessons, 30 projects and 22 lab registrations. The previous status, next-task list, curriculum guide and architecture record were absent. The starting priorities came from the brief, roadmap and inspection of the actual code. The starting Python suite passed 89 tests.
+
+## Public release
+
+The owner authorized publication to [Pankaj-0678/deep-learning-atlas](https://github.com/Pankaj-0678/deep-learning-atlas). GitHub Pages serves [the live textbook](https://pankaj-0678.github.io/deep-learning-atlas/) over HTTPS from the root of `gh-pages`. The [initial deployment](https://github.com/Pankaj-0678/deep-learning-atlas/actions/runs/50048843456) succeeded. The 119-page local audit passed with the project prefix. An unauthenticated Chromium session opened the homepage and intro lesson, searched for BPTT, executed the NumPy example and displayed three captured states. It also changed a weight in Lab 23, downloaded the fit-line notebook and Python script, and checked mobile layout and lesson links at 390 pixels. There were no HTTP or page errors during this session.
+
+See [release instructions](README.md#github-pages) for subsequent authorized updates. Keep the normal development build at the domain root. Rebuild with the project base path for the deployment branch.
 
 ## Current scope
 
@@ -37,4 +43,4 @@ The first browser runs exposed Windows navigation payload 404s, broad text selec
 
 ## Limits
 
-Python and notebook execution do not validate every output. Browser checks cover selected workflows in Chromium. No independent confirmation of external citations, deployment, formal accessibility audit or expert editorial review took place. The small training fixtures illustrate mechanisms and cannot establish production performance. See [the task queue](NEXT_TASKS.md) for remaining work.
+Python and notebook execution do not validate every output. Browser checks cover selected workflows in Chromium. Independent confirmation of external citations, a formal accessibility audit and expert editorial review remain open. The small training fixtures illustrate mechanisms and cannot establish production performance. See [the task queue](NEXT_TASKS.md) for remaining work.
