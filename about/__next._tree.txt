@@ -1,0 +1,4 @@
+:HL["/deep-learning-atlas/_next/static/css/99066c8124ca9687.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"section","t":"d","k":"about","s":["_not-found","_global-error","icon.svg","labs","lessons","projects"]},"h":96,"c":"$Q2"}]]
+0:{"b":"O-ZSLtGpqbIqCQvmRW4qI","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,0 +1,43 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-4af1453abe7ff604.js"
+3:"static/chunks/app/layout-22c27526565ef84a.js"
+4:I[5052,["500","$2","177","$3"],"Provider"]
+5:"static/chunks/app/page-5d27caeb18ffbab2.js"
+6:I[1772,["500","$2","974","$5"],"Nav"]
+7:I[7121,[],""]
+8:I[4581,[],""]
+9:"static/chunks/app/projects/%5Bid%5D/page-501aece95d0b3f16.js"
+a:I[8500,["500","$2","801","$9"],""]
+1d:"ViewportBoundary"
+1e:I[484,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[484,[],"$1f"]
+21:"$Sreact.suspense"
+22:I[6869,[],"IconMark"]
+:HL["/deep-learning-atlas/_next/static/css/99066c8124ca9687.css","style"]
+c:X
+f:X
+f:C
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"inner stack","children":[["$","$La",null,{"className":"label","href":"/projects/","children":["← Projects / ","Beginner"]}],["$","h1",null,{"children":"Simulate gradient descent"}],["$","p",null,{"className":"deck","children":"Predict which learning rates approach the minimum, which oscillate and which move farther away. Test those predictions using a text plot."}],["$","div",null,{"className":"flex wrap","children":[["$","a",null,{"className":"btn primary","download":true,"href":"/deep-learning-atlas/notebooks/descent-race.ipynb","children":"Download notebook"}],["$","a",null,{"download":true,"className":"btn","href":"/deep-learning-atlas/examples/descent-race-project.py","children":"Python source"}]]}],["$","p",null,{"children":["Review ",["$","$La",null,{"href":"/lessons/optimization/","children":"From gradient descent to AdamW"}]," before starting."]}],["$","h2",null,{"children":"Data and tools"}],["$","p",null,{"children":"An original scalar quadratic has minimum 3. No files or datasets are needed. Use standard Python 3.10+ on a CPU."}],["$","h2",null,{"children":"Build it"}],["$","ol",null,{"className":"stack","children":[["$","li","Start at 5 and set the curvature c to one. The loss is c(w − 3)² / 2. Differentiate it to get c(w − 3). Record the initial value before updating.",{"children":"Start at 5 and set the curvature c to one. The loss is c(w − 3)² / 2. Differentiate it to get c(w − 3). Record the initial value before updating."}],["$","li","With zero momentum the gap multiplies by 1 − rate × c after every step. Sort the five candidate rates into shrinking, alternating and growing paths before running the file.",{"children":"With zero momentum the gap multiplies by 1 − rate × c after every step. Sort the five candidate rates into shrinking, alternating and growing paths before running the file."}],["$","li","Simulate 20 steps per rate and inspect every second point. A vertical bar marks the optimum, an asterisk marks the iterate and an exclamation mark means the point lies outside the displayed range.",{"children":"Simulate 20 steps per rate and inspect every second point. A vertical bar marks the optimum, an asterisk marks the iterate and an exclamation mark means the point lies outside the displayed range."}],"$L13"]}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a"]}],null,"$L1b"]}],"p":"$@1c","v":null,"s":"$c"}}]]
+10:[["children",{"s":{"n":"id","t":"d","k":"descent-race","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@11","v":"$f","s":"$c"},"c":"$Q12"}]]
+d:[["children",{"s":"projects","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/deep-learning-atlas/_next/static/css/99066c8124ca9687.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L4",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L6",null,{}],["$","main",null,{"id":"main","children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"container flex wrap","children":[["$","b",null,{"children":"Deep Learning Atlas"}],["$","$La",null,{"href":"/about/","children":"About"}],["$","$La",null,{"href":"/references/","children":"References"}],["$","$La",null,{"href":"/progress/","children":"My progress"}],["$","$La",null,{"href":"/search/","children":"Search"}]]}]]}]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Simulate gradient descent · Deep Learning Atlas"}],["$","meta","1",{"name":"description","content":"An interactive textbook on neural networks. Derive equations, change parameters and run code from first principles."}],["$","link","2",{"rel":"icon","href":"/deep-learning-atlas/icon.svg?d61bd9643e299c14","type":"image/svg+xml","sizes":"any"}],["$","$L22","3",{}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$c"}},"u":"$@24","b":"O-ZSLtGpqbIqCQvmRW4qI"}
+25:I[484,[],"OutletBoundary"]
+13:["$","li","Try momentum at rate 0.2. This simulator adds the gradient to 0.8 times the prior velocity without averaging. Compare the first hit on the target neighborhood with the final distance.",{"children":"Try momentum at rate 0.2. This simulator adds the gradient to 0.8 times the prior velocity without averaging. Compare the first hit on the target neighborhood with the final distance."}]
+14:["$","p",null,{"children":["Open the notebook in Jupyter or Colab, or run ",["$","code",null,{"children":["python ","descent-race","-project.py"]}]," with the dependencies above."]}]
+15:["$","h2",null,{"children":"Evaluate"}]
+16:["$","p",null,{"children":"Record first entry within 0.01 of the minimum, root mean squared distance over the full path and final loss. A path can enter the target neighborhood and then leave it."}]
+17:["$","h2",null,{"children":"Debug"}]
+18:["$","p",null,{"children":"At rate 1 and curvature 1, plain descent should arrive in one update. If it misses, check the factor one half in the loss and the sign of the update."}]
+19:["$","h2",null,{"children":"Extend the experiment"}]
+1a:["$","p",null,{"children":"Double curvature and derive the new range of stable positive rates. Add a second coordinate with a much smaller curvature and compare how quickly each coordinate converges."}]
+1b:["$","$L25",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+c:300
+26:null
+24:true
+c:C
+11:"$undefined"
+e:"$undefined"
+b:"$undefined"
+23:"$undefined"
+1c:"$undefined"

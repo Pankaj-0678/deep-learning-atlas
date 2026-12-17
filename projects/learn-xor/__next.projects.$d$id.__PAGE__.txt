@@ -1,0 +1,43 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-4af1453abe7ff604.js"
+3:"static/chunks/app/layout-22c27526565ef84a.js"
+4:I[5052,["500","$2","177","$3"],"Provider"]
+5:"static/chunks/app/page-5d27caeb18ffbab2.js"
+6:I[1772,["500","$2","974","$5"],"Nav"]
+7:I[7121,[],""]
+8:I[4581,[],""]
+9:"static/chunks/app/projects/%5Bid%5D/page-501aece95d0b3f16.js"
+a:I[8500,["500","$2","801","$9"],""]
+1d:"ViewportBoundary"
+1e:I[484,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[484,[],"$1f"]
+21:"$Sreact.suspense"
+22:I[6869,[],"IconMark"]
+:HL["/deep-learning-atlas/_next/static/css/99066c8124ca9687.css","style"]
+c:X
+f:X
+f:C
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"inner stack","children":[["$","$La",null,{"className":"label","href":"/projects/","children":["← Projects / ","Beginner"]}],["$","h1",null,{"children":"Train an XOR neural network"}],["$","p",null,{"className":"deck","children":"Learn a two-switch alarm without supplying the hidden features. Trace the complete gradient of a nonlinear classifier."}],["$","div",null,{"className":"flex wrap","children":[["$","a",null,{"className":"btn primary","download":true,"href":"/deep-learning-atlas/notebooks/learn-xor.ipynb","children":"Download notebook"}],["$","a",null,{"download":true,"className":"btn","href":"/deep-learning-atlas/examples/learn-xor-project.py","children":"Python source"}]]}],["$","p",null,{"children":["Review ",["$","$La",null,{"href":"/lessons/backprop/","children":"Backpropagation through a small network"}]," before starting."]}],["$","h2",null,{"children":"Data and tools"}],["$","p",null,{"children":"The four original binary input pairs exhaust the XOR truth table. This is a fitting experiment with no unseen examples. Install NumPy on Python 3.10+ and run on a CPU."}],["$","h2",null,{"children":"Build it"}],["$","ol",null,{"className":"stack","children":[["$","li","Read the input as a 2 × 4 matrix with one switch pair per column. The single target row contains one for disagreeing switches.",{"children":"Read the input as a 2 × 4 matrix with one switch pair per column. The single target row contains one for disagreeing switches."}],["$","li","Initialize four hidden units with distinct seeded weights. Apply tanh to the first affine layer. A second affine layer produces one logit per pair. Compute the mean binary cross-entropy.",{"children":"Initialize four hidden units with distinct seeded weights. Apply tanh to the first affine layer. A second affine layer produces one logit per pair. Compute the mean binary cross-entropy."}],["$","li","Send (probabilities − targets) / 4 through the output weights and multiply by 1 − h² for the hidden activation. Sum the bias gradients across examples and check all four parameter shapes.",{"children":"Send (probabilities − targets) / 4 through the output weights and multiply by 1 − h² for the hidden activation. Sum the bias gradients across examples and check all four parameter shapes."}],"$L13"]}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a"]}],null,"$L1b"]}],"p":"$@1c","v":null,"s":"$c"}}]]
+10:[["children",{"s":{"n":"id","t":"d","k":"learn-xor","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@11","v":"$f","s":"$c"},"c":"$Q12"}]]
+d:[["children",{"s":"projects","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/deep-learning-atlas/_next/static/css/99066c8124ca9687.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L4",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L6",null,{}],["$","main",null,{"id":"main","children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"container flex wrap","children":[["$","b",null,{"children":"Deep Learning Atlas"}],["$","$La",null,{"href":"/about/","children":"About"}],["$","$La",null,{"href":"/references/","children":"References"}],["$","$La",null,{"href":"/progress/","children":"My progress"}],["$","$La",null,{"href":"/search/","children":"Search"}]]}]]}]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Train an XOR neural network · Deep Learning Atlas"}],["$","meta","1",{"name":"description","content":"An interactive textbook on neural networks. Derive equations, change parameters and run code from first principles."}],["$","link","2",{"rel":"icon","href":"/deep-learning-atlas/icon.svg?d61bd9643e299c14","type":"image/svg+xml","sizes":"any"}],["$","$L22","3",{}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$c"}},"u":"$@24","b":"O-ZSLtGpqbIqCQvmRW4qI"}
+25:I[484,[],"OutletBoundary"]
+13:["$","li","Train by simultaneous updates for 1,000 steps. Compare every probability with 0.5 and write out the predicted truth table. Check that the two negative corners remain below threshold.",{"children":"Train by simultaneous updates for 1,000 steps. Compare every probability with 0.5 and write out the predicted truth table. Check that the two negative corners remain below threshold."}]
+14:["$","p",null,{"children":["Open the notebook in Jupyter or Colab, or run ",["$","code",null,{"children":["python ","learn-xor","-project.py"]}]," with the dependencies above."]}]
+15:["$","h2",null,{"children":"Evaluate"}]
+16:["$","p",null,{"children":"Record the final log loss and the fraction of four labels recovered. Exact classification and high confidence are different goals. This experiment says nothing about generalization to other inputs."}]
+17:["$","h2",null,{"children":"Debug"}]
+18:["$","p",null,{"children":"A flat prediction near 0.5 can indicate identical hidden units. Check for all-zero initialization and confirm that the first matrix receives gradients before updating the second."}]
+19:["$","h2",null,{"children":"Extend the experiment"}]
+1a:["$","p",null,{"children":"Remove tanh and its derivative. Explain why the model loses the ability to separate XOR. Restore the activation and compare widths 1, 2 and 4 over five random seeds."}]
+1b:["$","$L25",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+c:300
+26:null
+24:true
+c:C
+11:"$undefined"
+e:"$undefined"
+b:"$undefined"
+23:"$undefined"
+1c:"$undefined"

@@ -1,0 +1,44 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-4af1453abe7ff604.js"
+3:"static/chunks/app/layout-22c27526565ef84a.js"
+4:I[5052,["500","$2","177","$3"],"Provider"]
+5:"static/chunks/app/page-5d27caeb18ffbab2.js"
+6:I[1772,["500","$2","974","$5"],"Nav"]
+7:I[7121,[],""]
+8:I[4581,[],""]
+9:"static/chunks/app/projects/%5Bid%5D/page-501aece95d0b3f16.js"
+a:I[8500,["500","$2","801","$9"],""]
+1e:"ViewportBoundary"
+1f:I[484,[],"$1e"]
+20:"MetadataBoundary"
+21:I[484,[],"$20"]
+22:"$Sreact.suspense"
+23:I[6869,[],"IconMark"]
+:HL["/deep-learning-atlas/_next/static/css/99066c8124ca9687.css","style"]
+c:X
+f:X
+f:C
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"inner stack","children":[["$","$La",null,{"className":"label","href":"/projects/","children":["← Projects / ","Beginner"]}],["$","h1",null,{"children":"Build a miniature autograd engine"}],["$","p",null,{"className":"deck","children":"Teach a scalar program to differentiate its own calculation graph and fit a shared parameter. Verify that every path contributes."}],["$","div",null,{"className":"flex wrap","children":[["$","a",null,{"className":"btn primary","download":true,"href":"/deep-learning-atlas/notebooks/scalar-engine.ipynb","children":"Download notebook"}],["$","a",null,{"download":true,"className":"btn","href":"/deep-learning-atlas/examples/scalar-engine-project.py","children":"Python source"}]]}],["$","p",null,{"children":["Review ",["$","$La",null,{"href":"/lessons/autograd/","children":"Build automatic differentiation from scalar operations"}]," before starting."]}],["$","h2",null,{"children":"Data and tools"}],["$","p",null,{"children":"The original objective squares the difference between tanh(2w + w) and 0.5. There is one scalar observation and no external dataset. Use standard Python 3.10+ on a CPU."}],["$","h2",null,{"children":"Build it"}],["$","ol",null,{"className":"stack","children":[["$","li","A Python class defines how each Value object stores a number and its incoming edges. The special methods for addition and multiplication let ordinary operators construct new nodes. Store one local derivative per edge.",{"children":"A Python class defines how each Value object stores a number and its incoming edges. The special methods for addition and multiplication let ordinary operators construct new nodes. Store one local derivative per edge."}],["$","li","Walk backward through parents using a function that calls itself. Record a node after its parents and visit each node only once. A set remembers which nodes have already been seen.",{"children":"Walk backward through parents using a function that calls itself. Record a node after its parents and visit each node only once. A set remembers which nodes have already been seen."}],"$L13","$L14"]}],"$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}],null,"$L1c"]}],"p":"$@1d","v":null,"s":"$c"}}]]
+10:[["children",{"s":{"n":"id","t":"d","k":"scalar-engine","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@11","v":"$f","s":"$c"},"c":"$Q12"}]]
+d:[["children",{"s":"projects","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/deep-learning-atlas/_next/static/css/99066c8124ca9687.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L4",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L6",null,{}],["$","main",null,{"id":"main","children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"container flex wrap","children":[["$","b",null,{"children":"Deep Learning Atlas"}],["$","$La",null,{"href":"/about/","children":"About"}],["$","$La",null,{"href":"/references/","children":"References"}],["$","$La",null,{"href":"/progress/","children":"My progress"}],["$","$La",null,{"href":"/search/","children":"Search"}]]}]]}]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Build a miniature autograd engine · Deep Learning Atlas"}],["$","meta","1",{"name":"description","content":"An interactive textbook on neural networks. Derive equations, change parameters and run code from first principles."}],["$","link","2",{"rel":"icon","href":"/deep-learning-atlas/icon.svg?d61bd9643e299c14","type":"image/svg+xml","sizes":"any"}],["$","$L23","3",{}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$c"}},"u":"$@25","b":"O-ZSLtGpqbIqCQvmRW4qI"}
+26:I[484,[],"OutletBoundary"]
+13:["$","li","Clear old gradients and seed the loss with one. Traverse the recorded order in reverse. Multiply by each local derivative and add to each parent, including both edges of a square.",{"children":"Clear old gradients and seed the loss with one. Traverse the recorded order in reverse. Multiply by each local derivative and add to each parent, including both edges of a square."}]
+14:["$","li","Compare the derivative at w = 0.1 against a central difference. Rebuild the graph for each of 40 gradient updates and inspect the prediction against the target.",{"children":"Compare the derivative at w = 0.1 against a central difference. Rebuild the graph for each of 40 gradient updates and inspect the prediction against the target."}]
+15:["$","p",null,{"children":["Open the notebook in Jupyter or Colab, or run ",["$","code",null,{"children":["python ","scalar-engine","-project.py"]}]," with the dependencies above."]}]
+16:["$","h2",null,{"children":"Evaluate"}]
+17:["$","p",null,{"children":"Record the absolute difference between the engine derivative and the numerical estimate. With ordinary double precision a gap below 0.000001 is a useful check here. Measure final squared error separately."}]
+18:["$","h2",null,{"children":"Debug"}]
+19:["$","p",null,{"children":"If the square derivative is half the expected value, check whether a set of edges discarded duplicate parents. Deduplicate node visits while preserving every edge. Deep chains may exceed Python’s recursion limit."}]
+1a:["$","h2",null,{"children":"Extend the experiment"}]
+1b:["$","p",null,{"children":"Change the shared expression to w × w + w and derive its derivative by hand. Add an exponential node, test its local rate, then replace the recursive traversal with an explicit stack."}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+c:300
+27:null
+25:true
+c:C
+11:"$undefined"
+e:"$undefined"
+b:"$undefined"
+24:"$undefined"
+1d:"$undefined"

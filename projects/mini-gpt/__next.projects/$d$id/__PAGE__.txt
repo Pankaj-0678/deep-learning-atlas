@@ -1,0 +1,44 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-4af1453abe7ff604.js"
+3:"static/chunks/app/layout-22c27526565ef84a.js"
+4:I[5052,["500","$2","177","$3"],"Provider"]
+5:"static/chunks/app/page-5d27caeb18ffbab2.js"
+6:I[1772,["500","$2","974","$5"],"Nav"]
+7:I[7121,[],""]
+8:I[4581,[],""]
+9:"static/chunks/app/projects/%5Bid%5D/page-501aece95d0b3f16.js"
+a:I[8500,["500","$2","801","$9"],""]
+1e:"ViewportBoundary"
+1f:I[484,[],"$1e"]
+20:"MetadataBoundary"
+21:I[484,[],"$20"]
+22:"$Sreact.suspense"
+23:I[6869,[],"IconMark"]
+:HL["/deep-learning-atlas/_next/static/css/99066c8124ca9687.css","style"]
+c:X
+f:X
+f:C
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"inner stack","children":[["$","$La",null,{"className":"label","href":"/projects/","children":["← Projects / ","Advanced"]}],["$","h1",null,{"children":"Train a miniature GPT-style model"}],["$","p",null,{"className":"deck","children":"Train a character-level decoder on a copy language, then separate next-token prediction quality from exact copying."}],["$","div",null,{"className":"flex wrap","children":[["$","a",null,{"className":"btn primary","download":true,"href":"/deep-learning-atlas/notebooks/mini-gpt.ipynb","children":"Download notebook"}],["$","a",null,{"download":true,"className":"btn","href":"/deep-learning-atlas/examples/mini-gpt-project.py","children":"Python source"}]]}],["$","p",null,{"children":["Review ",["$","$La",null,{"href":"/lessons/transformer-gradients/","children":"Differentiate a complete Transformer block"}]," before starting."]}],["$","h2",null,{"children":"Data and tools"}],["$","p",null,{"children":"Python 3.11 and CPU PyTorch. The script generates 64 synthetic messages of the form ^abc=abc$ using all three-letter words over a–d. No outside text or license is required. Every seventh complete message is held out."}],["$","h2",null,{"children":"Build it"}],["$","ol",null,{"className":"stack","children":[["$","li","Treat each character as one token. The caret starts a message and the dollar sign ends it. Pair the first eight characters with the last eight so the model predicts the next symbol.",{"children":"Treat each character as one token. The caret starts a message and the dollar sign ends it. Pair the first eight characters with the last eight so the model predicts the next symbol."}],["$","li","Add token and position vectors. Stack two pre-normalized blocks, each with four causal heads, a feedforward expansion and residual connections. Tie the output projection to the input embedding table.",{"children":"Add token and position vectors. Stack two pre-normalized blocks, each with four causal heads, a feedforward expansion and residual connections. Tie the output projection to the input embedding table."}],"$L13","$L14"]}],"$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}],null,"$L1c"]}],"p":"$@1d","v":null,"s":"$c"}}]]
+10:[["children",{"s":{"n":"id","t":"d","k":"mini-gpt","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@11","v":"$f","s":"$c"},"c":"$Q12"}]]
+d:[["children",{"s":"projects","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/deep-learning-atlas/_next/static/css/99066c8124ca9687.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L4",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L6",null,{}],["$","main",null,{"id":"main","children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"container flex wrap","children":[["$","b",null,{"children":"Deep Learning Atlas"}],["$","$La",null,{"href":"/about/","children":"About"}],["$","$La",null,{"href":"/references/","children":"References"}],["$","$La",null,{"href":"/progress/","children":"My progress"}],["$","$La",null,{"href":"/search/","children":"Search"}]]}]]}]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Train a miniature GPT-style model · Deep Learning Atlas"}],["$","meta","1",{"name":"description","content":"An interactive textbook on neural networks. Derive equations, change parameters and run code from first principles."}],["$","link","2",{"rel":"icon","href":"/deep-learning-atlas/icon.svg?d61bd9643e299c14","type":"image/svg+xml","sizes":"any"}],["$","$L23","3",{}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$c"}},"u":"$@25","b":"O-ZSLtGpqbIqCQvmRW4qI"}
+26:I[484,[],"OutletBoundary"]
+13:["$","li","Minimize mean next-character cross-entropy using AdamW. Clip the total gradient norm to one before each step. The default CPU run uses width 32 for 140 updates. For a larger experiment call main(full=True) with width 64, three blocks and 400 updates.",{"children":"Minimize mean next-character cross-entropy using AdamW. Clip the total gradient norm to one before each step. The default CPU run uses width 32 for 140 updates. For a larger experiment call main(full=True) with width 64, three blocks and 400 updates."}]
+14:["$","li","Evaluate complete held-out messages. Then supply only the prefix through the equals sign and generate four symbols. Require the copied word and stop symbol to be exactly correct.",{"children":"Evaluate complete held-out messages. Then supply only the prefix through the equals sign and generate four symbols. Require the copied word and stop symbol to be exactly correct."}]
+15:["$","p",null,{"children":["Open the notebook in Jupyter or Colab, or run ",["$","code",null,{"children":["python ","mini-gpt","-project.py"]}]," with the dependencies above."]}]
+16:["$","h2",null,{"children":"Evaluate"}]
+17:["$","p",null,{"children":"Exponentiate mean held-out cross-entropy to get perplexity. Also inspect exact-copy accuracy. The initial three letters are difficult to predict from a start symbol alone, so perfect copying can coexist with nonzero language modeling loss."}]
+18:["$","h2",null,{"children":"Debug"}]
+19:["$","p",null,{"children":"Check for overlapping records before shifting. If perplexity is high while copying is accurate, separately measure positions after the equals sign. If generation repeats one character, inspect the shift and tied projection."}]
+1a:["$","h2",null,{"children":"Extend the experiment"}]
+1b:["$","p",null,{"children":"Change the rule to reversal. Train a matched model with a separate output matrix and compare exact-match counts over several seeds. Include the parameter-count change."}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+c:300
+27:null
+25:true
+c:C
+11:"$undefined"
+e:"$undefined"
+b:"$undefined"
+24:"$undefined"
+1d:"$undefined"

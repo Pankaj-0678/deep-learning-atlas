@@ -1,0 +1,45 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-4af1453abe7ff604.js"
+3:"static/chunks/app/layout-22c27526565ef84a.js"
+4:I[5052,["500","$2","177","$3"],"Provider"]
+5:"static/chunks/app/page-5d27caeb18ffbab2.js"
+6:I[1772,["500","$2","974","$5"],"Nav"]
+7:I[7121,[],""]
+8:I[4581,[],""]
+9:"static/chunks/app/projects/%5Bid%5D/page-501aece95d0b3f16.js"
+a:I[8500,["500","$2","801","$9"],""]
+1f:"ViewportBoundary"
+20:I[484,[],"$1f"]
+21:"MetadataBoundary"
+22:I[484,[],"$21"]
+23:"$Sreact.suspense"
+24:I[6869,[],"IconMark"]
+:HL["/deep-learning-atlas/_next/static/css/99066c8124ca9687.css","style"]
+c:X
+f:X
+f:C
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"inner stack","children":[["$","$La",null,{"className":"label","href":"/projects/","children":["← Projects / ","Intermediate"]}],["$","h1",null,{"children":"Translate into a miniature language"}],["$","p",null,{"className":"deck","children":"Learn a small lexicon, reorder three words and emit a stop symbol. Test combinations unseen in training while keeping each individual word familiar."}],["$","div",null,{"className":"flex wrap","children":[["$","a",null,{"className":"btn primary","download":true,"href":"/deep-learning-atlas/notebooks/toy-translation.ipynb","children":"Download notebook"}],["$","a",null,{"download":true,"className":"btn","href":"/deep-learning-atlas/examples/toy-translation-project.py","children":"Python source"}]]}],["$","p",null,{"children":["Review ",["$","$La",null,{"href":"/lessons/seq2seq/","children":"Learn to reverse a message"}]," before starting."]}],["$","h2",null,{"children":"Data and tools"}],["$","p",null,{"children":"Generate 64 descriptions from four sizes, four colors and four objects. The fictional target language puts the object first. A deterministic split holds out 16 triples. Original synthetic examples, no third-party data or dataset license required. Run on CPU with Python 3 and PyTorch 2.x. Set FULL to True for the longer experiment."}],["$","h2",null,{"children":"Build it"}],["$","ol",null,{"className":"stack","children":[["$","li","Assign separate source and target vocabularies. Source size color object becomes target object size color followed by end. For example, small red vase maps to va mi ru and then end.",{"children":"Assign separate source and target vocabularies. Source size color object becomes target object size color followed by end. For example, small red vase maps to va mi ru and then end."}],["$","li","Reserve triples whose three local indices sum to a multiple of four. Each subject appears across many training contexts, preventing a split made entirely of unknown words.",{"children":"Reserve triples whose three local indices sum to a multiple of four. Each subject appears across many training contexts, preventing a split made entirely of unknown words."}],"$L13","$L14","$L15"]}],"$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c"]}],null,"$L1d"]}],"p":"$@1e","v":null,"s":"$c"}}]]
+10:[["children",{"s":{"n":"id","t":"d","k":"toy-translation","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@11","v":"$f","s":"$c"},"c":"$Q12"}]]
+d:[["children",{"s":"projects","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/deep-learning-atlas/_next/static/css/99066c8124ca9687.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L4",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L6",null,{}],["$","main",null,{"id":"main","children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"container flex wrap","children":[["$","b",null,{"children":"Deep Learning Atlas"}],["$","$La",null,{"href":"/about/","children":"About"}],["$","$La",null,{"href":"/references/","children":"References"}],["$","$La",null,{"href":"/progress/","children":"My progress"}],["$","$La",null,{"href":"/search/","children":"Search"}]]}]]}]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Translate into a miniature language · Deep Learning Atlas"}],["$","meta","1",{"name":"description","content":"An interactive textbook on neural networks. Derive equations, change parameters and run code from first principles."}],["$","link","2",{"rel":"icon","href":"/deep-learning-atlas/icon.svg?d61bd9643e299c14","type":"image/svg+xml","sizes":"any"}],["$","$L24","3",{}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$c"}},"u":"$@26","b":"O-ZSLtGpqbIqCQvmRW4qI"}
+27:I[484,[],"OutletBoundary"]
+13:["$","li","Read source vectors with a GRU and initialize a decoder with its final state. The decoder receives a start ID and shifted target embeddings. The output layer includes end and excludes start.",{"children":"Read source vectors with a GRU and initialize a decoder with its final state. The decoder receives a start ID and shifted target embeddings. The output layer includes end and excludes start."}]
+14:["$","li","Minimize mean token cross-entropy over all four target positions. During inference feed back greedy choices and stop at the first end. An eight-step limit catches runaway sequences.",{"children":"Minimize mean token cross-entropy over all four target positions. During inference feed back greedy choices and stop at the first end. An eight-step limit catches runaway sequences."}]
+15:["$","li","Read the printed examples and compare the entire generated sequence with the reference, including the stop ID. Separate wrong words, wrong ordering and failure to terminate.",{"children":"Read the printed examples and compare the entire generated sequence with the reference, including the stop ID. Separate wrong words, wrong ordering and failure to terminate."}]
+16:["$","p",null,{"children":["Open the notebook in Jupyter or Colab, or run ",["$","code",null,{"children":["python ","toy-translation","-project.py"]}]," with the dependencies above."]}]
+17:["$","h2",null,{"children":"Evaluate"}]
+18:["$","p",null,{"children":"Exact match requires the whole translation and correct termination. All examples obey one rule, so a high score demonstrates composition within this miniature grammar only."}]
+19:["$","h2",null,{"children":"Debug"}]
+1a:["$","p",null,{"children":"Both languages use integer IDs. Check the rendered words with the correct vocabulary before comparing them. Avoid passing gold tokens into the inference loop."}]
+1b:["$","h2",null,{"children":"Extend the experiment"}]
+1c:["$","p",null,{"children":"Add an optional adjective and an alternate target order for one object category. Decide how to handle padding and specify a new held-out split before fitting."}]
+1d:["$","$L27",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
+c:300
+28:null
+26:true
+c:C
+11:"$undefined"
+e:"$undefined"
+b:"$undefined"
+25:"$undefined"
+1e:"$undefined"

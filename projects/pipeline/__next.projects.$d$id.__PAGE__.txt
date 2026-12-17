@@ -1,0 +1,42 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-4af1453abe7ff604.js"
+3:"static/chunks/app/layout-22c27526565ef84a.js"
+4:I[5052,["500","$2","177","$3"],"Provider"]
+5:"static/chunks/app/page-5d27caeb18ffbab2.js"
+6:I[1772,["500","$2","974","$5"],"Nav"]
+7:I[7121,[],""]
+8:I[4581,[],""]
+9:"static/chunks/app/projects/%5Bid%5D/page-501aece95d0b3f16.js"
+a:I[8500,["500","$2","801","$9"],""]
+1c:"ViewportBoundary"
+1d:I[484,[],"$1c"]
+1e:"MetadataBoundary"
+1f:I[484,[],"$1e"]
+20:"$Sreact.suspense"
+21:I[6869,[],"IconMark"]
+:HL["/deep-learning-atlas/_next/static/css/99066c8124ca9687.css","style"]
+c:X
+f:X
+f:C
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"inner stack","children":[["$","$La",null,{"className":"label","href":"/projects/","children":["← Projects / ","Advanced"]}],["$","h1",null,{"children":"Train, select and reload a classifier"}],["$","p",null,{"className":"deck","children":"Create a reproducible pipeline with preprocessing, validation-based selection and a final test."}],["$","div",null,{"className":"flex wrap","children":[["$","a",null,{"className":"btn primary","download":true,"href":"/deep-learning-atlas/notebooks/pipeline.ipynb","children":"Download notebook"}],["$","a",null,{"download":true,"className":"btn","href":"/deep-learning-atlas/examples/pipeline-project.py","children":"Python source"}]]}],["$","p",null,{"children":["Review ",["$","$La",null,{"href":"/lessons/evaluation/","children":"When accuracy hides the mistakes"}]," before starting."]}],["$","h2",null,{"children":"Data and tools"}],["$","p",null,{"children":"Python 3.10+ with NumPy on CPU. Generate 800 original noisy cases with three numeric features at different scales."}],["$","h2",null,{"children":"Build it"}],["$","ol",null,{"className":"stack","children":[["$","li","Split indices into 480 training, 160 validation and 160 test cases before estimating means and scales.",{"children":"Split indices into 480 training, 160 validation and 160 test cases before estimating means and scales."}],["$","li","Apply training statistics to all splits. Append an intercept and compute logistic gradients with a penalty on non-bias weights.",{"children":"Apply training statistics to all splits. Append an intercept and compute logistic gradients with a penalty on non-bias weights."}],["$","li","Run 150 updates at each of three penalties. Save the lowest validation log loss checkpoint with its preprocessing inside a temporary folder.",{"children":"Run 150 updates at each of three penalties. Save the lowest validation log loss checkpoint with its preprocessing inside a temporary folder."}]]}],["$","p",null,{"children":["Open the notebook in Jupyter or Colab, or run ","$L13"," with the dependencies above."]}],"$L14","$L15","$L16","$L17","$L18","$L19"]}],null,"$L1a"]}],"p":"$@1b","v":null,"s":"$c"}}]]
+10:[["children",{"s":{"n":"id","t":"d","k":"pipeline","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@11","v":"$f","s":"$c"},"c":"$Q12"}]]
+d:[["children",{"s":"projects","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/deep-learning-atlas/_next/static/css/99066c8124ca9687.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L4",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L6",null,{}],["$","main",null,{"id":"main","children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"container flex wrap","children":[["$","b",null,{"children":"Deep Learning Atlas"}],["$","$La",null,{"href":"/about/","children":"About"}],["$","$La",null,{"href":"/references/","children":"References"}],["$","$La",null,{"href":"/progress/","children":"My progress"}],["$","$La",null,{"href":"/search/","children":"Search"}]]}]]}]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Train, select and reload a classifier · Deep Learning Atlas"}],["$","meta","1",{"name":"description","content":"An interactive textbook on neural networks. Derive equations, change parameters and run code from first principles."}],["$","link","2",{"rel":"icon","href":"/deep-learning-atlas/icon.svg?d61bd9643e299c14","type":"image/svg+xml","sizes":"any"}],["$","$L21","3",{}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$c"}},"u":"$@23","b":"O-ZSLtGpqbIqCQvmRW4qI"}
+24:I[484,[],"OutletBoundary"]
+13:["$","code",null,{"children":["python ","pipeline","-project.py"]}]
+14:["$","h2",null,{"children":"Evaluate"}]
+15:["$","p",null,{"children":"Load the selected model and evaluate untouched test data exactly once. Accuracy records class decisions while log loss penalizes confident mistakes."}]
+16:["$","h2",null,{"children":"Debug"}]
+17:["$","p",null,{"children":"If restored scores drift, compare training and restored standardized inputs. Temporary files are removed at script exit."}]
+18:["$","h2",null,{"children":"Extend the experiment"}]
+19:["$","p",null,{"children":"Add early stopping and preserve a separate calibration split. Try a different random split without revising the original experiment."}]
+1a:["$","$L24",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
+c:300
+25:null
+23:true
+c:C
+11:"$undefined"
+e:"$undefined"
+b:"$undefined"
+22:"$undefined"
+1b:"$undefined"
