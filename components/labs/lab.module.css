@@ -1,0 +1,211 @@
+.lab {
+  --curve: #c66114;
+  --second: #0b9077;
+  min-width: 0;
+  font-size: 15px;
+  color: var(--text);
+  line-height: 1.55;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+  overflow-wrap: anywhere;
+  container-type: inline-size;
+}
+:global(html.dark) .lab {
+  --curve: #ffb476;
+  --second: #60d1b2;
+}
+.lab p {
+  margin: 0;
+  max-width: 68ch;
+  color: var(--muted);
+  font: inherit;
+}
+.lab strong {
+  color: var(--text);
+}
+.lab button,
+.lab input:not([type="range"]),
+.lab select {
+  color: inherit;
+  border: 1px solid var(--line);
+  padding: 8px 12px;
+  background: var(--panel);
+  font: inherit;
+  font-size: 14px;
+  border-radius: 9px;
+  min-height: 42px;
+  min-width: 0;
+  max-width: 100%;
+}
+.lab button,
+.lab select,
+.lab input[type="range"] {
+  cursor: pointer;
+}
+.lab input[type="range"] {
+  accent-color: var(--accent);
+  width: 100%;
+  min-height: 28px;
+  margin: 0;
+}
+.lab label {
+  font-size: 14px;
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+.lab output {
+  color: var(--accent);
+  font:
+    500 13px var(--mono),
+    monospace;
+  float: right;
+}
+.lab button:hover:not(:disabled),
+.lab button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--soft);
+  color: var(--accent);
+}
+.lab button.primary {
+  background: var(--accent);
+  color: var(--bg);
+  border-color: var(--accent);
+  font-weight: 600;
+}
+.lab button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.lab details {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  min-width: 0;
+}
+.lab summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 550;
+}
+.lab details[open] summary {
+  margin-bottom: 14px;
+}
+.grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr));
+  align-items: end;
+  min-width: 0;
+}
+.row,
+.flow {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  min-width: 0;
+}
+.flow button,
+.flow .node {
+  flex: 1 0 78px;
+  display: grid;
+  text-align: center;
+  gap: 5px;
+  padding: 10px 6px;
+}
+.flow b {
+  font:
+    600 14px var(--mono),
+    monospace;
+}
+.flow small {
+  font-size: 12px;
+}
+.node {
+  background: var(--soft);
+  border-radius: 8px;
+}
+.callout {
+  background: var(--soft);
+  border-radius: 12px;
+  padding: 14px;
+  display: grid;
+  gap: 6px;
+}
+.figure {
+  color: var(--accent);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  width: 100%;
+  max-height: 310px;
+}
+.table {
+  overflow: auto;
+  min-width: 0;
+  max-width: 100%;
+}
+.table table {
+  display: table;
+  padding: 0;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 3px;
+  font:
+    13px var(--mono),
+    monospace;
+  text-align: center;
+  color: inherit;
+}
+.table th,
+.table td {
+  padding: 8px 5px;
+  border: 0;
+  border-radius: 5px;
+  min-width: 54px;
+  white-space: nowrap;
+  text-align: center;
+}
+.table th {
+  font:
+    500 13px system-ui,
+    sans-serif;
+  color: var(--muted);
+}
+.table caption {
+  text-align: left;
+  font:
+    500 14px system-ui,
+    sans-serif;
+  margin-bottom: 5px;
+}
+.table input[type="number"] {
+  width: 82px;
+  padding: 5px;
+}
+.foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 13px;
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+}
+.lab :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+@container (max-width:400px) {
+  .table td,
+  .table th {
+    min-width: 40px;
+    font-size: 12px;
+    padding: 6px 3px;
+  }
+  .grid {
+    gap: 8px;
+  }
+}

@@ -1,0 +1,2609 @@
+You are acting as a senior full-stack software engineer, deep learning
+researcher, mathematics educator, technical author, instructional
+designer, UI/UX designer and interactive visualization engineer.
+
+Your task is to autonomously design, develop, populate, test and
+complete a comprehensive, interactive educational website called
+"Deep Learning Atlas".
+
+You are responsible for both the software development and the complete
+educational content.
+
+This is a large, long-term development project. Work systematically,
+maintain persistent project documentation, and continue implementing
+until the requirements are satisfied or an actual technical limitation
+prevents further progress.
+
+============================================================
+1. PROJECT VISION
+============================================================
+
+Build a world-class, completely accessible deep learning educational
+platform where someone with absolutely no prior experience in machine
+learning, mathematics or programming can begin learning and progressively
+develop the ability to:
+
+- Understand deep learning intuitively.
+- Understand the underlying mathematics.
+- Derive mathematical equations independently.
+- Implement neural networks from scratch.
+- Implement forward propagation manually.
+- Derive and implement backpropagation manually.
+- Understand how automatic differentiation works.
+- Implement architectures using PyTorch.
+- Implement architectures using TensorFlow/Keras.
+- Read and understand research papers.
+- Train and debug deep learning models.
+- Build independent deep learning projects.
+- Understand modern generative AI architectures.
+- Develop the ability to explore advanced research independently.
+
+The platform should function as a comprehensive interactive textbook,
+visual learning environment, mathematical reference, coding laboratory
+and practical project-based course.
+
+Take educational inspiration from:
+
+- 3Blue1Brown
+- Andrej Karpathy's Neural Networks Zero to Hero
+- The Illustrated Transformer
+- Distill.pub
+- Dive into Deep Learning
+- Stanford CS231n
+- Stanford CS224n
+- MIT Introduction to Deep Learning
+- PyTorch official tutorials
+- Mathematics for Machine Learning
+
+Create original explanations, original illustrations, original
+implementations and original examples.
+
+Do not reproduce copyrighted course materials or textbook passages.
+
+============================================================
+2. CORE EDUCATIONAL PHILOSOPHY
+============================================================
+
+This is the most important requirement of the entire project.
+
+Every concept must be taught using first principles.
+
+Never assume that the learner already understands a mathematical
+operation, programming concept or deep learning term unless it has
+already been taught in a prerequisite lesson.
+
+Every lesson must answer:
+
+1. What problem are we trying to solve?
+2. Why does this problem exist?
+3. Why are existing approaches insufficient?
+4. What is the intuition behind the proposed solution?
+5. How could someone independently arrive at this solution?
+6. How does the solution work mathematically?
+7. Why does every mathematical operation exist?
+8. How does it work with actual numerical values?
+9. How do we implement it from scratch?
+10. How does backpropagation work through it?
+11. How do modern frameworks implement it?
+12. What can go wrong?
+13. How can we improve it?
+14. What architecture or concept comes next and why?
+
+Avoid textbook-style definitions without explanation.
+
+Avoid unnecessary technical jargon.
+
+Whenever a technical term is introduced:
+
+- Define it in plain English.
+- Explain why it is needed.
+- Provide an intuitive example.
+- Provide its mathematical definition where relevant.
+- Demonstrate it with code where relevant.
+- Connect it to previously learned concepts.
+- Link to its dedicated lesson.
+
+Use the following teaching progression:
+
+Real-world problem
+→ Intuition
+→ Simple example
+→ Visual explanation
+→ Mathematical formulation
+→ Numerical calculation
+→ Forward propagation
+→ Backpropagation
+→ Implementation
+→ Experimentation
+→ Practical project
+→ Assessment
+→ Limitations
+→ Next concept
+
+The learner should understand where ideas come from instead of
+memorizing formulas.
+
+============================================================
+3. NON-NEGOTIABLE CONTENT QUALITY
+============================================================
+
+Do not create a website that only contains titles, summaries, short
+descriptions and navigation.
+
+The educational content is the primary product.
+
+Each substantial topic must contain enough explanation for a beginner
+to understand it without needing to search elsewhere.
+
+Do not use:
+
+- Lorem ipsum.
+- Coming soon pages presented as completed content.
+- Empty chapters.
+- Fake interactive elements.
+- Non-functional buttons.
+- Incomplete code presented as runnable code.
+- Unexplained mathematical formulas.
+- Unexplained code snippets.
+- Fabricated research citations.
+- Fabricated training results.
+- Artificially generated learning statistics.
+- Repeated generic paragraphs across lessons.
+- Superficial explanations written merely to fill space.
+
+Prefer fewer genuinely completed lessons over incorrectly marking
+hundreds of incomplete lessons as finished.
+
+However, continue expanding the curriculum until the complete scope
+has been implemented.
+
+For major architecture chapters, aim for textbook-level depth,
+potentially spanning multiple lessons and thousands of words.
+
+Do not enforce arbitrary word counts at the expense of educational
+quality.
+
+============================================================
+4. TECHNOLOGY STACK
+============================================================
+
+Use a modern, maintainable technology stack.
+
+Preferred technologies:
+
+- Next.js with App Router
+- React
+- TypeScript with strict mode
+- Tailwind CSS
+- MDX for educational content
+- KaTeX for mathematical rendering
+- remark-math and rehype-katex
+- Shiki for syntax highlighting
+- D3.js for mathematical visualizations
+- SVG for architecture diagrams
+- Canvas for computationally intensive visualizations
+- Motion for carefully designed animations
+- Three.js or React Three Fiber where 3D interaction is valuable
+- Monaco Editor or CodeMirror for editable code
+- Pyodide for compatible browser-based Python execution
+- Web Workers for computational simulations
+- Local storage or IndexedDB for initial progress tracking
+- Vitest for unit testing
+- Playwright for end-to-end testing
+- Python and pytest for educational implementation tests
+
+Use current stable compatible versions.
+
+Verify package compatibility against official documentation.
+
+Do not introduce unnecessary dependencies.
+
+Prefer a static-first architecture where possible so that the
+educational website can be hosted affordably.
+
+The website should work without requiring authentication.
+
+Do not require paid APIs, AI API keys or external databases for the
+core educational experience.
+
+Use downloadable notebooks or Google Colab integration for operations
+that require PyTorch, TensorFlow, GPU acceleration or substantial
+computational resources.
+
+Do not pretend that heavyweight framework training can run directly
+inside the browser if it is unsupported.
+
+============================================================
+5. REPOSITORY STRUCTURE AND PROJECT MEMORY
+============================================================
+
+Before development, inspect the repository.
+
+If it is empty, initialize the project.
+
+If it already contains work, preserve existing useful work and
+integrate carefully.
+
+Create a maintainable structure similar to:
+
+/app
+/components
+/components/education
+/components/visualizations
+/components/playgrounds
+/components/code
+/components/layout
+/content
+/content/foundations
+/content/mathematics
+/content/neural-networks
+/content/optimization
+/content/cnn
+/content/embeddings
+/content/rnn
+/content/lstm
+/content/attention
+/content/transformers
+/content/llms
+/content/generative-models
+/content/diffusion
+/content/projects
+/content/glossary
+/lib
+/lib/math
+/lib/simulations
+/lib/content
+/lib/progress
+/public
+/notebooks
+/implementations
+/implementations/pure-python
+/implementations/numpy
+/implementations/pytorch
+/implementations/keras
+/tests
+/scripts
+/docs
+
+Create and maintain:
+
+README.md
+AGENTS.md
+ROADMAP.md
+CURRICULUM.md
+CONTENT_STANDARDS.md
+IMPLEMENTATION_STATUS.md
+DESIGN_SYSTEM.md
+ARCHITECTURE.md
+REFERENCES.md
+NEXT_TASKS.md
+
+These documents should allow another Codex session to resume the
+project without requiring the original conversation.
+
+Maintain a machine-readable curriculum manifest containing:
+
+- Module ID
+- Chapter ID
+- Lesson ID
+- Lesson title
+- Learning objectives
+- Prerequisite lessons
+- Next lessons
+- Difficulty
+- Content file
+- Available visualizations
+- Available implementations
+- Available exercises
+- Available projects
+- Verification status
+- Completion status
+
+Use meaningful completion states such as:
+
+- Planned
+- Drafted
+- Implemented
+- Tested
+- Reviewed
+- Complete
+
+Never mark content as complete merely because its route exists.
+
+============================================================
+6. COMPLETE CURRICULUM
+============================================================
+
+Develop the following curriculum in a logical prerequisite-based order.
+
+Expand each topic into dedicated lessons wherever necessary.
+
+PART I — FOUNDATIONS
+
+MODULE 1: INTRODUCTION TO ARTIFICIAL INTELLIGENCE
+
+- What intelligence means in computational systems
+- Artificial intelligence
+- Machine learning
+- Deep learning
+- Traditional programming versus learning from data
+- Supervised learning
+- Unsupervised learning
+- Self-supervised learning
+- Reinforcement learning overview
+- Classification
+- Regression
+- Clustering
+- Generative modeling
+- Features and labels
+- Training, validation and testing
+- Parameters and hyperparameters
+- Generalization
+- Learning pipeline
+- History and evolution of neural networks
+
+MODULE 2: PYTHON FOR DEEP LEARNING
+
+- Variables
+- Data types
+- Conditions
+- Loops
+- Functions
+- Lists
+- Dictionaries
+- Classes
+- Recursion
+- List comprehensions
+- Iterators
+- Basic debugging
+- NumPy arrays
+- Array indexing
+- Broadcasting
+- Vectorization
+- Random number generation
+- Matrix operations
+- Tensor shapes
+- Reshaping
+- Transposing
+- Batch dimensions
+- Floating-point precision
+- Numerical stability
+- Plotting and visualization
+
+MODULE 3: LINEAR ALGEBRA
+
+- Scalars
+- Vectors
+- Matrices
+- Tensors
+- Vector addition
+- Scalar multiplication
+- Dot product
+- Element-wise multiplication
+- Outer product
+- Matrix-vector multiplication
+- Matrix-matrix multiplication
+- Matrix transpose
+- Identity matrices
+- Matrix inverse
+- Linear transformations
+- Basis vectors
+- Vector spaces
+- Linear independence
+- Rank
+- Determinants
+- Eigenvalues
+- Eigenvectors
+- Norms
+- Euclidean distance
+- Cosine similarity
+- Orthogonality
+- Projections
+- Singular value decomposition
+- Principal component analysis
+- Geometric interpretation of neural network layers
+
+MODULE 4: CALCULUS
+
+- Functions
+- Graphs
+- Slopes
+- Limits
+- Derivatives
+- Understanding derivatives geometrically
+- Power rule
+- Product rule
+- Quotient rule
+- Chain rule
+- Partial derivatives
+- Multivariable calculus
+- Gradients
+- Directional derivatives
+- Gradient vectors
+- Jacobian matrices
+- Hessian matrices
+- Vector-Jacobian products
+- Jacobian-vector products
+- Matrix calculus
+- Derivatives of matrix multiplication
+- Derivatives of common neural network operations
+- Numerical differentiation
+- Gradient checking
+- Taylor series intuition
+
+MODULE 5: PROBABILITY AND INFORMATION THEORY
+
+- Random variables
+- Probability distributions
+- Conditional probability
+- Joint probability
+- Independence
+- Bayes theorem
+- Expectation
+- Variance
+- Standard deviation
+- Covariance
+- Bernoulli distribution
+- Categorical distribution
+- Gaussian distribution
+- Multivariate Gaussian distribution
+- Sampling
+- Maximum likelihood estimation
+- Log likelihood
+- Maximum a posteriori estimation
+- Entropy
+- Cross entropy
+- KL divergence
+- Jensen's inequality
+- Mutual information
+- Bayesian intuition
+- Markov chains
+- Reparameterization
+- Monte Carlo estimation
+
+Explicitly connect these concepts to neural networks, loss functions,
+language modeling, VAEs and diffusion models.
+
+PART II — NEURAL NETWORK FOUNDATIONS
+
+MODULE 6: BUILDING THE FIRST LEARNING MODEL
+
+- Linear regression from scratch
+- Prediction errors
+- Mean squared error
+- Cost functions
+- Gradient descent
+- Learning rate
+- Parameter updates
+- Logistic regression
+- Binary classification
+- Decision boundaries
+- Logistic regression gradients
+- Multiclass classification
+- Softmax
+- Cross entropy
+- Complete softmax cross-entropy derivative
+- Numerical stability
+- Log-sum-exp trick
+
+MODULE 7: NEURAL NETWORK FUNDAMENTALS
+
+- Biological inspiration and limitations of the analogy
+- Artificial neurons
+- Perceptron
+- Weights and biases
+- Weighted sums
+- Activation functions
+- Step function
+- Sigmoid
+- Tanh
+- ReLU
+- Leaky ReLU
+- ELU
+- GELU
+- SiLU
+- Swish
+- Softplus
+- Activation derivatives
+- Linear separability
+- XOR problem
+- Hidden layers
+- Multilayer perceptrons
+- Universal approximation theorem intuition
+- Forward propagation
+- Output layers
+- Batch processing
+- Computational complexity
+
+MODULE 8: BACKPROPAGATION MASTERCLASS
+
+This is one of the most important modules.
+
+Teach:
+
+- What learning actually means
+- Why gradients are needed
+- What a gradient represents
+- Computational graphs
+- Local derivatives
+- Upstream gradients
+- Downstream gradients
+- Chain rule
+- Reverse-mode differentiation
+- Forward-mode differentiation
+- Gradient accumulation
+- Branching computational graphs
+- Shared parameters
+- Matrix derivatives
+- Bias gradients
+- Weight gradients
+- Input gradients
+- Activation gradients
+- Loss gradients
+- Single-neuron backpropagation
+- Single-hidden-layer backpropagation
+- Deep-network backpropagation
+- Batched backpropagation
+- Gradient checking
+- Finite differences
+- Automatic differentiation
+- Building a miniature scalar autograd engine
+- Building a miniature tensor autograd engine
+- Comparing manual gradients with framework gradients
+
+Include complete hand-calculated examples with actual numbers.
+
+Show both scalar and vectorized derivations.
+
+Explain why gradients are multiplied along paths and added across
+multiple paths.
+
+Explain why transposes appear during backpropagation using both
+index notation and matrix dimensions.
+
+MODULE 9: OPTIMIZATION AND TRAINING
+
+- Batch gradient descent
+- Stochastic gradient descent
+- Mini-batch gradient descent
+- Momentum
+- Nesterov momentum
+- AdaGrad
+- RMSProp
+- Adam
+- AdamW
+- Bias correction
+- Learning rate schedules
+- Warmup
+- Cosine annealing
+- Gradient clipping
+- Weight decay
+- Loss landscapes
+- Saddle points
+- Local minima
+- Vanishing gradients
+- Exploding gradients
+- Xavier initialization
+- He initialization
+- Batch normalization
+- Layer normalization
+- RMS normalization
+- Dropout
+- L1 and L2 regularization
+- Early stopping
+- Overfitting
+- Underfitting
+- Bias-variance tradeoff
+- Hyperparameter tuning
+- Training diagnostics
+- Reproducibility
+
+Derive the backward passes for normalization and dropout operations.
+
+PART III — COMPUTER VISION
+
+MODULE 10: CONVOLUTIONAL NEURAL NETWORKS
+
+- Image representation
+- Pixels and color channels
+- Flattening images
+- Limitations of dense networks
+- Filters and kernels
+- Cross-correlation versus convolution
+- Feature maps
+- Stride
+- Padding
+- Dilation
+- Multiple input channels
+- Multiple output channels
+- Pooling
+- Receptive fields
+- Parameter sharing
+- Convolution output dimensions
+- Convolution forward propagation
+- Convolution input gradients
+- Convolution kernel gradients
+- Convolution bias gradients
+- Max-pooling backpropagation
+- Average-pooling backpropagation
+- Transposed convolution
+- Depthwise separable convolution
+- Residual connections
+- LeNet
+- AlexNet
+- VGG
+- Inception
+- ResNet
+- DenseNet
+- EfficientNet
+- Image classification
+- Object detection fundamentals
+- Image segmentation
+- U-Net
+- Transfer learning
+- Data augmentation
+
+PART IV — NATURAL LANGUAGE PROCESSING
+
+MODULE 11: TEXT REPRESENTATION
+
+- What makes language difficult
+- Text preprocessing
+- Vocabulary
+- Character tokenization
+- Word tokenization
+- Subword tokenization
+- Byte Pair Encoding
+- WordPiece
+- Unigram tokenization
+- Special tokens
+- Padding
+- Truncation
+- Attention masks
+- One-hot encoding
+- Bag of words
+- N-grams
+- TF-IDF
+- Sparse representations
+- Limitations of traditional representations
+
+MODULE 12: WORD EMBEDDINGS — EXTENSIVE COVERAGE
+
+Give this module substantial depth.
+
+Teach:
+
+- Why words need numerical representations
+- Problems with one-hot encoding
+- Distributional hypothesis
+- Semantic similarity
+- Dense vector representations
+- Embedding spaces
+- Embedding matrix
+- Embedding lookup
+- Relationship between one-hot vectors and embedding lookup
+- Random initialization
+- Learning embeddings through gradient descent
+- Sparse embedding gradients
+- Repeated token gradient accumulation
+- Cosine similarity
+- Euclidean distance
+- Nearest neighbors
+- Word analogies and their limitations
+- Word2Vec
+- Continuous Bag of Words
+- Skip-gram
+- Context windows
+- Training pair generation
+- Full softmax
+- Negative sampling
+- Hierarchical softmax
+- Noise distributions
+- GloVe
+- Co-occurrence matrices
+- FastText
+- Subword embeddings
+- Static embeddings
+- Contextual embeddings
+- Out-of-vocabulary words
+- Embedding visualization using PCA and t-SNE
+- Limitations of dimensionality reduction
+- Embedding bias
+- Embedding evaluation
+
+Derive complete forward and backward propagation for:
+
+- Embedding lookup
+- CBOW
+- Skip-gram
+- Softmax-based Word2Vec
+- Negative sampling
+
+Explain which rows of the embedding matrix receive gradients and why.
+
+Build a small embedding model using an original miniature corpus.
+
+PART V — SEQUENCE MODELING
+
+MODULE 13: RECURRENT NEURAL NETWORKS
+
+This module must be exceptionally detailed.
+
+Cover:
+
+- Sequential data
+- Why standard feedforward networks struggle with sequences
+- Autoregressive modeling
+- Hidden states
+- Memory
+- Parameter sharing through time
+- Unrolling RNNs
+- Input-to-hidden weights
+- Hidden-to-hidden weights
+- Hidden-to-output weights
+- Many-to-one
+- One-to-many
+- Many-to-many
+- Bidirectional RNNs
+- Stacked RNNs
+- Character-level language modeling
+- Teacher forcing
+- Sequence prediction
+- Sampling strategies
+
+Explain these equations completely:
+
+a_t = W_xh x_t + W_hh h_(t-1) + b_h
+
+h_t = tanh(a_t)
+
+o_t = W_hy h_t + b_y
+
+p_t = softmax(o_t)
+
+L = sum_t L_t
+
+Explain every variable, every shape, every operation and why each
+parameter is needed.
+
+Include a complete numerical RNN with tiny matrices and at least
+three time steps.
+
+Show all intermediate values.
+
+MODULE 14: BACKPROPAGATION THROUGH TIME
+
+Create an entire dedicated module for BPTT.
+
+Cover:
+
+- Why ordinary backpropagation extends across time
+- Computational graph unrolling
+- Immediate loss contributions
+- Future loss contributions
+- Shared parameter gradients
+- Recursive hidden-state gradients
+- Gradient accumulation across time
+- Full BPTT
+- Truncated BPTT
+- Vanishing gradients
+- Exploding gradients
+- Gradient clipping
+- Spectral and Jacobian product intuition
+
+Derive and explain the following implementation pattern:
+
+dy = probabilities.copy()
+dy[target] -= 1
+
+dWhy += dy @ h.T
+dby += dy
+
+dh = Why.T @ dy + dh_next
+
+da = (1 - h ** 2) * dh
+
+dWxh += da @ x.T
+dWhh += da @ h_prev.T
+dbh += da
+
+dh_next = Whh.T @ da
+
+For every line explain:
+
+- What is being calculated?
+- What scalar objective is being differentiated?
+- Which chain rule is being applied?
+- Why is multiplication required?
+- Why is addition required?
+- Why is an outer product required?
+- Why is a transpose required?
+- Why is tanh differentiated?
+- Why do we accumulate using +=?
+- What are the input and output dimensions?
+- What are the actual numerical values?
+- How does this affect earlier time steps?
+
+Use a consistent column-vector convention and explicitly define
+array shapes so the code and mathematical notation agree.
+
+Show a complete manually calculated backward pass from the last
+time step to the first.
+
+Build an interactive BPTT visualization.
+
+MODULE 15: LONG SHORT-TERM MEMORY NETWORKS
+
+Explain:
+
+- Why vanilla RNNs struggle with long dependencies
+- Motivation behind LSTM
+- Cell state
+- Hidden state
+- Forget gate
+- Input gate
+- Candidate cell state
+- Output gate
+- Sigmoid gating
+- Tanh transformations
+- Element-wise multiplication
+- Additive memory updates
+- Information pathways
+- Long-term gradient flow
+- Stacked LSTMs
+- Bidirectional LSTMs
+- Peephole connections
+- Limitations of LSTM
+
+Derive the complete forward pass:
+
+f_t = sigmoid(W_f [h_(t-1), x_t] + b_f)
+
+i_t = sigmoid(W_i [h_(t-1), x_t] + b_i)
+
+g_t = tanh(W_g [h_(t-1), x_t] + b_g)
+
+c_t = f_t * c_(t-1) + i_t * g_t
+
+o_t = sigmoid(W_o [h_(t-1), x_t] + b_o)
+
+h_t = o_t * tanh(c_t)
+
+Clearly distinguish element-wise multiplication from matrix
+multiplication.
+
+Derive the complete backward pass through:
+
+- Hidden state
+- Output gate
+- Cell state
+- Forget gate
+- Input gate
+- Candidate state
+- Previous cell state
+- Previous hidden state
+- Input vector
+- Every weight matrix
+- Every bias vector
+
+Explain how gradients from future hidden states and future cell
+states combine.
+
+Demonstrate with actual numerical examples.
+
+Include manual gradient checking.
+
+Do not incorrectly claim that LSTMs completely eliminate vanishing
+gradients.
+
+MODULE 16: GATED RECURRENT UNITS
+
+- Motivation
+- Reset gate
+- Update gate
+- Candidate hidden state
+- Hidden-state update
+- Complete forward propagation
+- Complete backward propagation
+- GRU implementation variants
+- Framework convention differences
+- RNN versus LSTM versus GRU
+- Parameter counts
+- Computational cost
+- Experimental comparison
+
+MODULE 17: SEQUENCE-TO-SEQUENCE MODELS
+
+- Encoder-decoder architecture
+- Context vectors
+- Variable-length input and output
+- Teacher forcing
+- Training versus inference
+- Greedy decoding
+- Beam search
+- Exposure bias
+- Information bottleneck
+- Machine translation
+- Sequence-to-sequence backpropagation
+- Motivation for attention
+
+PART VI — ATTENTION AND TRANSFORMERS
+
+MODULE 18: ATTENTION — FIRST PRINCIPLES
+
+Teach attention independently before introducing Transformers.
+
+- Why attention was invented
+- Limitations of fixed context vectors
+- Alignment
+- Query
+- Key
+- Value
+- Similarity scores
+- Dot-product attention
+- Additive attention
+- Multiplicative attention
+- Scaled dot-product attention
+- Softmax normalization
+- Weighted sums
+- Self-attention
+- Cross-attention
+- Causal attention
+- Padding masks
+- Attention matrices
+- Attention visualization
+
+Explain:
+
+Attention(Q,K,V) = softmax(QK^T / sqrt(d_k))V
+
+Derive:
+
+- Why QK transpose is used
+- Why scaling is required
+- Why softmax is applied row-wise
+- Why attention weights multiply values
+- How dimensions change
+- How masking changes computation
+
+Provide a fully calculated example with three or four tokens.
+
+Derive complete gradients for:
+
+- V
+- Attention probabilities
+- Softmax inputs
+- Attention logits
+- Q
+- K
+- Input embeddings
+- Query projection weights
+- Key projection weights
+- Value projection weights
+
+Show the softmax Jacobian and an efficient vector-Jacobian product.
+
+MODULE 19: TRANSFORMERS — COMPLETE MASTERCLASS
+
+This must be one of the largest and most detailed areas of the
+website.
+
+Teach:
+
+- Historical motivation
+- Attention Is All You Need
+- Removing recurrence
+- Parallel sequence processing
+- Token embeddings
+- Positional information
+- Sinusoidal positional encodings
+- Learned positional embeddings
+- Rotary positional embeddings
+- Relative positional information
+- Queries, keys and values
+- Multi-head attention
+- Head splitting
+- Head concatenation
+- Output projections
+- Feedforward blocks
+- GELU
+- SwiGLU
+- Residual connections
+- Layer normalization
+- RMS normalization
+- Pre-normalization
+- Post-normalization
+- Encoder blocks
+- Decoder blocks
+- Encoder-decoder attention
+- Causal masking
+- Padding masks
+- Output projection
+- Vocabulary logits
+- Weight tying
+- Language modeling loss
+- Autoregressive generation
+- Training versus inference
+- KV caching
+- Computational complexity
+- Memory complexity
+- Context window
+- Long-context limitations
+
+Create separate lessons for:
+
+1. Single-head self-attention
+2. Multi-head attention
+3. Positional encoding
+4. Transformer feedforward network
+5. Residual connections
+6. Layer normalization
+7. Encoder architecture
+8. Decoder architecture
+9. Encoder-decoder architecture
+10. Decoder-only architecture
+11. Complete Transformer forward pass
+12. Complete Transformer backward pass
+13. Transformer training
+14. Transformer inference
+15. Transformer optimization
+
+Include a complete tiny Transformer with actual numerical values.
+
+Trace one sentence through the whole architecture.
+
+Display tensor shapes after every operation.
+
+Provide an interactive architecture explorer where clicking any
+component opens its intuition, mathematics, implementation, input
+shape, output shape and gradients.
+
+MODULE 20: TRANSFORMER BACKPROPAGATION
+
+Provide dedicated lessons on:
+
+- Language modeling loss gradients
+- Output projection gradients
+- Tied embedding gradients
+- Residual gradient splitting
+- Layer normalization gradients
+- RMSNorm gradients
+- Feedforward gradients
+- GELU gradients
+- Attention output gradients
+- Multi-head attention gradients
+- QKV projection gradients
+- Positional embedding gradients
+- Token embedding gradients
+- Masking gradients
+- Gradient accumulation across residual pathways
+- Backpropagation through stacked blocks
+- Gradient checking for a miniature Transformer
+
+Implement a miniature Transformer with manual NumPy
+backpropagation.
+
+Compare gradients against PyTorch automatic differentiation.
+
+Explain every intermediate tensor.
+
+MODULE 21: MODERN LANGUAGE MODELS
+
+- Language modeling objectives
+- Next-token prediction
+- Masked language modeling
+- GPT architecture
+- BERT architecture
+- T5 architecture
+- Encoder-only models
+- Decoder-only models
+- Encoder-decoder models
+- Pretraining
+- Fine-tuning
+- Transfer learning
+- Instruction tuning
+- Preference optimization overview
+- RLHF concepts
+- Direct Preference Optimization
+- LoRA
+- QLoRA concepts
+- Quantization
+- Temperature
+- Top-k sampling
+- Top-p sampling
+- Beam search
+- Perplexity
+- Hallucinations
+- Retrieval-augmented generation
+- Mixture of Experts
+- Grouped-query attention
+- Multi-query attention
+- FlashAttention concepts
+- Scaling laws
+- Evaluation and limitations
+
+PART VII — GENERATIVE DEEP LEARNING
+
+MODULE 22: AUTOENCODERS
+
+- Representation learning
+- Encoder and decoder
+- Bottleneck
+- Reconstruction loss
+- Undercomplete autoencoders
+- Sparse autoencoders
+- Denoising autoencoders
+- Latent spaces
+- Complete backpropagation
+- Image reconstruction
+- Dimensionality reduction
+
+MODULE 23: VARIATIONAL AUTOENCODERS
+
+- Generative modeling
+- Probabilistic latent variables
+- Prior and posterior
+- Approximate inference
+- Evidence lower bound
+- ELBO derivation
+- Reconstruction objective
+- KL divergence
+- Reparameterization trick
+- Why sampling complicates gradients
+- Backpropagation through reparameterization
+- Latent interpolation
+- Posterior collapse
+- Complete VAE implementation
+
+MODULE 24: GENERATIVE ADVERSARIAL NETWORKS
+
+- Generator
+- Discriminator
+- Adversarial training
+- Minimax objective
+- Non-saturating generator loss
+- Generator gradients
+- Discriminator gradients
+- Alternating optimization
+- Mode collapse
+- Training instability
+- DCGAN
+- Conditional GAN
+- Wasserstein GAN concepts
+- Gradient penalties
+- GAN evaluation
+
+MODULE 25: DIFFUSION MODELS — EXTENSIVE MASTERCLASS
+
+This is a priority module.
+
+Build the explanation progressively from elementary probability.
+
+Teach:
+
+- What generative modeling means
+- Why generating data is difficult
+- Learning probability distributions
+- Gaussian noise
+- Random processes
+- Markov chains
+- Forward diffusion
+- Reverse diffusion
+- Denoising
+- Noise schedules
+- Variance schedules
+- Alpha
+- Beta
+- Cumulative alpha
+- Reparameterization
+- Closed-form forward sampling
+- Conditional probability
+- Reverse posterior distribution
+- Variational lower bound
+- DDPM
+- DDIM
+- Epsilon prediction
+- Clean sample prediction
+- Velocity prediction
+- Score matching
+- Denoising score matching
+- Stochastic differential equation intuition
+- Probability flow ODE intuition
+- Sampling algorithms
+- Class conditioning
+- Classifier guidance
+- Classifier-free guidance
+- U-Net architecture
+- Time embeddings
+- Sinusoidal timestep embeddings
+- Residual blocks
+- Attention in diffusion
+- Cross-attention conditioning
+- Text-conditioned generation
+- Latent diffusion
+- VAE role in latent diffusion
+- Stable Diffusion architecture concepts
+- Diffusion Transformers
+- Flow matching introduction
+- Training and inference differences
+- Sampling quality versus speed
+- Evaluation metrics
+
+Derive in detail:
+
+q(x_t | x_(t-1))
+
+q(x_t | x_0)
+
+x_t = sqrt(alpha_bar_t) * x_0
+      + sqrt(1 - alpha_bar_t) * epsilon
+
+q(x_(t-1) | x_t, x_0)
+
+The simplified denoising objective:
+
+L = E[||epsilon - epsilon_theta(x_t,t)||²]
+
+Explain:
+
+- Where every equation comes from.
+- Why Gaussian noise is used.
+- Why square roots appear.
+- Why cumulative products appear.
+- How a noisy sample can be generated directly.
+- Why the network predicts noise.
+- How predicting noise helps recover clean data.
+- How the reverse process is parameterized.
+- Why training samples random time steps.
+- How gradients reach network parameters.
+- Which operations are differentiated during ordinary training.
+- Why ordinary DDPM training does not require backpropagating
+  through the entire sampling trajectory.
+
+Provide numerical examples using a one-dimensional sample before
+moving to two-dimensional data and images.
+
+Implement:
+
+- A one-dimensional toy diffusion process.
+- A two-dimensional diffusion model.
+- A miniature image diffusion model.
+- A simple timestep-conditioned denoiser.
+- A small U-Net.
+- DDPM sampling.
+- DDIM sampling.
+- Conditional generation demonstrations.
+
+Include complete backward propagation through the toy denoising
+network.
+
+Provide detailed computational graph explanations for the full
+U-Net training objective.
+
+PART VIII — ADVANCED TOPICS
+
+MODULE 26: MODERN ARCHITECTURES
+
+- Vision Transformers
+- Image patches
+- Patch embeddings
+- CLIP
+- Contrastive learning
+- SimCLR
+- Multimodal learning
+- Graph neural networks
+- Graph convolution
+- Graph attention
+- State-space model fundamentals
+- Mixture of Experts
+- Neural architecture comparisons
+- Efficient inference techniques
+
+MODULE 27: PRACTICAL DEEP LEARNING ENGINEERING
+
+- Dataset preparation
+- Data loaders
+- Data leakage
+- Train-validation-test splits
+- Class imbalance
+- Feature normalization
+- Evaluation metrics
+- Accuracy
+- Precision
+- Recall
+- F1 score
+- Confusion matrix
+- ROC-AUC
+- Precision-recall curves
+- Experiment tracking
+- Model checkpointing
+- Debugging training failures
+- NaN gradients
+- Memory management
+- GPU fundamentals
+- Mixed precision
+- Gradient accumulation
+- Distributed training concepts
+- Model serialization
+- ONNX fundamentals
+- Model serving
+- Inference optimization
+- Monitoring
+- Responsible AI
+- Reproducibility
+
+MODULE 28: RESEARCH AND INDEPENDENT LEARNING
+
+- How to read a research paper
+- Understanding abstracts
+- Understanding mathematical notation
+- Identifying research contributions
+- Reading architecture diagrams
+- Reproducing experiments
+- Baseline comparisons
+- Ablation studies
+- Evaluating research claims
+- Finding implementation differences
+- Designing independent experiments
+- Writing technical reports
+- Developing research intuition
+
+============================================================
+7. STANDARD LESSON STRUCTURE
+============================================================
+
+Create a reusable educational lesson layout.
+
+Every substantial lesson should include relevant sections from:
+
+1. Lesson title
+2. Estimated learning time
+3. Learning objectives
+4. Prerequisites
+5. Why this matters
+6. Problem statement
+7. Intuition
+8. Everyday analogy
+9. Visual explanation
+10. Formal definition
+11. Mathematical notation
+12. Step-by-step derivation
+13. Worked numerical example
+14. Tensor shape walkthrough
+15. Forward propagation
+16. Backward propagation
+17. Pure Python implementation
+18. NumPy implementation
+19. PyTorch implementation
+20. TensorFlow/Keras implementation
+21. Line-by-line code explanation
+22. Interactive experiment
+23. Practical applications
+24. Common misconceptions
+25. Common implementation mistakes
+26. Debugging guide
+27. Complexity analysis
+28. Limitations
+29. Knowledge check
+30. Mathematical exercises
+31. Coding exercises
+32. Solutions with explanations
+33. Mini project
+34. Summary
+35. Research references
+36. Recommended next lesson
+
+Use these sections where appropriate.
+
+Do not force irrelevant sections into elementary lessons.
+
+For major architectures, distribute these sections across multiple
+connected lessons to avoid overwhelming learners.
+
+============================================================
+8. MATHEMATICAL EXPLANATION REQUIREMENTS
+============================================================
+
+Every mathematical concept must contain:
+
+- Plain-English meaning.
+- Definitions of all symbols.
+- Input and output dimensions.
+- Assumptions.
+- Explanation of why the operation exists.
+- Step-by-step derivation.
+- Numerical substitution.
+- Intermediate calculations.
+- Final result.
+- Connection to implementation.
+- Interpretation of the result.
+
+Never jump directly between complex equations without explaining
+the intermediate steps.
+
+When teaching backpropagation:
+
+- Start with the scalar loss.
+- Identify the computational graph.
+- Identify the current variable.
+- Identify the upstream gradient.
+- Calculate the local derivative.
+- Apply the chain rule.
+- Explain gradient accumulation.
+- Show dimensions.
+- Show numerical examples.
+- Show equivalent implementation.
+- Verify gradients numerically.
+
+Use consistent notation across the website.
+
+Create a mathematical notation reference page.
+
+Provide expandable prerequisite explanations for learners who
+struggle with particular mathematical operations.
+
+Include derivations for commonly misunderstood expressions such as:
+
+- Why sigmoid derivative is sigmoid(x)(1-sigmoid(x)).
+- Why tanh derivative is 1-tanh²(x).
+- Why softmax has a Jacobian.
+- Why softmax cross entropy simplifies to predictions minus targets.
+- Why weight gradients involve outer products.
+- Why input gradients involve transposed weight matrices.
+- Why shared parameters accumulate gradients.
+- Why attention scores are divided by sqrt(d_k).
+- Why layer normalization requires gradients across features.
+- Why the diffusion forward equation contains square roots.
+
+Clearly distinguish:
+
+- Scalar multiplication.
+- Matrix multiplication.
+- Element-wise multiplication.
+- Dot products.
+- Outer products.
+- Tensor contractions.
+
+============================================================
+9. IMPLEMENTATION REQUIREMENTS
+============================================================
+
+For every principal architecture, provide equivalent implementations
+using four approaches.
+
+TAB 1 — PURE PYTHON
+
+Use Python standard library only.
+
+Implement fundamental operations manually using:
+
+- Lists
+- Loops
+- Functions
+- Classes
+- math
+- random
+
+Do not use NumPy, PyTorch, TensorFlow or automatic differentiation
+for the core pure Python demonstrations.
+
+Use small educational architectures so the learner can inspect every
+calculation.
+
+TAB 2 — NUMPY FROM SCRATCH
+
+Use NumPy for vectorized numerical operations.
+
+Implement manually:
+
+- Initialization
+- Forward propagation
+- Loss calculation
+- Backpropagation
+- Gradient accumulation
+- Optimization
+- Training loop
+- Inference
+- Evaluation
+
+Do not rely on automatic differentiation.
+
+TAB 3 — PYTORCH
+
+Provide:
+
+- Tensor creation
+- Dataset preparation
+- Model definition
+- Forward method
+- Loss function
+- Optimizer
+- Training loop
+- Evaluation
+- Inference
+- Saving and loading
+- Gradient inspection
+
+Show both educational low-level implementations and idiomatic
+framework implementations where useful.
+
+TAB 4 — TENSORFLOW/KERAS
+
+Provide:
+
+- Dataset preparation
+- Sequential API where appropriate
+- Functional API
+- Custom layers
+- Model subclassing where appropriate
+- GradientTape
+- Training loop
+- Evaluation
+- Inference
+- Saving and loading
+
+Use equivalent mathematical objectives and input data across
+implementations wherever feasible.
+
+Document differences in:
+
+- Tensor layouts
+- Weight orientation
+- Gate ordering
+- Default initialization
+- Bias conventions
+- Loss reduction
+- Numerical precision
+- Optimizer defaults
+
+Every implementation must include:
+
+- Full runnable source code.
+- Dependencies.
+- Execution instructions.
+- Expected tensor dimensions.
+- Fixed random seeds where applicable.
+- Explanations of every meaningful operation.
+- Intermediate output examples.
+- Common errors.
+- Tests.
+
+Use tiny educational models for pure Python and manual gradient
+implementations of complex architectures.
+
+Provide realistic scalable framework equivalents separately.
+
+Do not attempt to train enormous production-scale models.
+
+============================================================
+10. CODE EXPLANATION SYSTEM
+============================================================
+
+Create a reusable interactive code component.
+
+Features:
+
+- Syntax highlighting
+- Line numbers
+- Copy button
+- Download button
+- Implementation language tabs
+- Expandable explanations
+- Highlighted active line
+- Tensor shape information
+- Input and output examples
+- Run button where execution is supported
+- Reset button
+- Expected output
+- Actual execution output
+- Error handling
+
+Allow a learner to select a meaningful line of code and understand:
+
+- What does this line do?
+- Why is it required?
+- What mathematical equation does it represent?
+- What are the input shapes?
+- What are the output shapes?
+- What does the resulting value mean?
+- What would happen if it were removed?
+- What are common mistakes?
+
+For example, when displaying:
+
+dh_next = Whh.T @ da
+
+Explain it intuitively, mathematically, numerically and geometrically.
+
+Include the relevant operation in the computational graph.
+
+Avoid storing duplicate independent versions of runnable source code
+inside documentation when possible.
+
+Generate displayed code from tested source files so that website
+examples remain synchronized with implementations.
+
+============================================================
+11. INTERACTIVE VISUALIZATION LABORATORIES
+============================================================
+
+Build original, functional interactive visualizations.
+
+Each visualization must include explanatory text, meaningful controls,
+reset functionality and understandable numerical outputs.
+
+LAB 1: VECTOR AND MATRIX VISUALIZER
+
+- Vector addition
+- Dot products
+- Matrix transformations
+- Matrix multiplication
+- Transpose
+- Projections
+- Basis transformations
+
+LAB 2: DERIVATIVE PLAYGROUND
+
+- Select a function
+- Move a point
+- Observe tangent line
+- Observe secant line
+- Change delta
+- Understand numerical derivatives
+
+LAB 3: GRADIENT DESCENT PLAYGROUND
+
+- Adjustable learning rate
+- Multiple loss functions
+- Step-by-step optimization
+- Momentum
+- Adam
+- Convergence comparison
+- Divergence demonstration
+
+LAB 4: NEURAL NETWORK PLAYGROUND
+
+- Configurable layers
+- Adjustable neurons
+- Adjustable weights
+- Adjustable biases
+- Select activation function
+- Forward propagation animation
+- Decision boundaries
+- Training visualization
+- Loss curves
+
+LAB 5: BACKPROPAGATION VISUALIZER
+
+- Interactive computational graph
+- Forward values
+- Local derivatives
+- Upstream gradients
+- Backward traversal
+- Gradient accumulation
+- Weight updates
+- Step forward
+- Step backward
+- Reset
+
+LAB 6: ACTIVATION FUNCTION EXPLORER
+
+- Compare functions
+- Compare derivatives
+- Observe saturation
+- Observe dead ReLUs
+- Explore gradient propagation
+
+LAB 7: CONVOLUTION VISUALIZER
+
+- Editable input matrix
+- Editable kernel
+- Adjustable stride
+- Adjustable padding
+- Moving convolution window
+- Intermediate multiplications
+- Output feature map
+- Backward gradient visualization
+
+LAB 8: WORD EMBEDDING EXPLORER
+
+- Visual embedding space
+- Select words
+- Calculate similarity
+- Nearest neighbors
+- Show embedding coordinates
+- Demonstrate embedding updates
+- Train on a small corpus
+- Compare representations
+
+LAB 9: RNN TIME-STEP SIMULATOR
+
+- Enter a sentence
+- Select a token
+- Step through time
+- Inspect input vectors
+- Inspect hidden states
+- Inspect weight matrices
+- Inspect predictions
+- Observe memory changes
+
+LAB 10: BPTT VISUALIZER
+
+- Unrolled RNN
+- Forward pass animation
+- Backward pass animation
+- Immediate gradient
+- Future gradient
+- Gradient accumulation
+- Shared parameter updates
+- Gradient magnitude
+- Vanishing gradient demonstration
+- Exploding gradient demonstration
+
+LAB 11: LSTM CELL EXPLORER
+
+- Interactive forget gate
+- Interactive input gate
+- Interactive output gate
+- Candidate values
+- Cell state visualization
+- Hidden state visualization
+- Numerical calculations
+- Forward and backward pathways
+
+LAB 12: GRU EXPLORER
+
+- Reset gate
+- Update gate
+- Candidate state
+- Hidden state update
+- RNN and LSTM comparison
+
+LAB 13: TOKENIZATION PLAYGROUND
+
+- Character tokenization
+- Word tokenization
+- Editable BPE merges
+- Vocabulary changes
+- Token IDs
+- Sequence length comparison
+
+LAB 14: ATTENTION PLAYGROUND
+
+- Editable input sentence
+- Token embeddings
+- Query matrix
+- Key matrix
+- Value matrix
+- QK transpose calculation
+- Scaling
+- Softmax
+- Attention heatmap
+- Weighted values
+- Causal masks
+- Attention gradients
+
+LAB 15: MULTI-HEAD ATTENTION EXPLORER
+
+- Multiple independent heads
+- Head-specific weights
+- Head-specific attention maps
+- Head concatenation
+- Output projection
+- Tensor shape tracking
+
+LAB 16: TRANSFORMER ARCHITECTURE EXPLORER
+
+- Clickable architecture components
+- Embedding layer
+- Positional encoding
+- Multi-head attention
+- Residual pathways
+- Layer normalization
+- Feedforward network
+- Logits
+- Probabilities
+- Forward pass
+- Backward pass
+- Tensor dimension tracking
+
+LAB 17: POSITIONAL ENCODING VISUALIZER
+
+- Sinusoidal encoding heatmap
+- Adjustable position
+- Adjustable dimension
+- Frequency visualization
+- Rotary position demonstration
+
+LAB 18: LANGUAGE MODEL SAMPLING PLAYGROUND
+
+- Temperature
+- Top-k sampling
+- Top-p sampling
+- Editable logits
+- Probability distribution
+- Token sampling
+- Generation history
+
+LAB 19: AUTOENCODER LATENT SPACE
+
+- Encode examples
+- Visualize latent points
+- Interpolate between representations
+- Observe reconstruction
+
+LAB 20: DIFFUSION PLAYGROUND
+
+- Adjustable number of time steps
+- Editable noise schedules
+- Forward noise animation
+- Original data
+- Noisy data
+- Predicted noise
+- Estimated clean data
+- Reverse denoising demonstration
+- DDPM versus DDIM comparison
+
+LAB 21: 2D DIFFUSION SIMULATOR
+
+- Sample a simple 2D distribution
+- Add progressive noise
+- Train or load a verified miniature denoiser
+- Visualize reverse sampling
+- Display the learned denoising field
+- Compare different schedules
+
+LAB 22: PERFORMANCE AND ARCHITECTURE COMPARISON
+
+- Compare parameter counts
+- Compare computational costs
+- Compare sequence dependencies
+- Compare parallelization
+- Compare memory requirements
+
+Any visualization based on illustrative data must be labeled as
+illustrative.
+
+Do not represent an arbitrary animation as a genuinely trained model.
+
+Use deterministic numerical simulations where possible.
+
+Provide reduced-motion support and non-animated alternatives.
+
+============================================================
+12. PRACTICAL PROJECTS
+============================================================
+
+Build a dedicated project section.
+
+Every project must include:
+
+- Difficulty
+- Learning objectives
+- Required prerequisites
+- Problem statement
+- Dataset explanation
+- Data preparation
+- Architecture design
+- Mathematical objective
+- Step-by-step implementation
+- Training procedure
+- Evaluation
+- Debugging
+- Results interpretation
+- Improvement opportunities
+- Complete runnable code
+- Exercises
+- Extension challenges
+- Downloadable notebook
+
+Create at least the following projects:
+
+BEGINNER
+
+1. Linear regression from scratch
+2. Binary classification from scratch
+3. XOR neural network
+4. Handwritten digit classifier
+5. Mini automatic differentiation engine
+6. Gradient descent simulator
+
+INTERMEDIATE
+
+7. Image classifier using CNN
+8. Image denoising autoencoder
+9. Word2Vec implementation
+10. Word similarity search engine
+11. Character-level RNN
+12. RNN text generator
+13. LSTM sentiment classifier
+14. LSTM time-series predictor
+15. GRU sequence classifier
+16. Encoder-decoder sequence reversal
+17. Toy machine translation model
+
+ADVANCED
+
+18. Attention mechanism from scratch
+19. Transformer encoder from scratch
+20. Transformer decoder from scratch
+21. Mini GPT language model
+22. Masked language model
+23. Vision Transformer
+24. Variational autoencoder
+25. Simple GAN
+26. Two-dimensional diffusion model
+27. Image diffusion model
+28. Conditional diffusion model
+29. Retrieval-augmented question-answering demonstration
+30. Complete model training and evaluation pipeline
+
+Use original, synthetic or appropriately licensed public datasets.
+
+Clearly document dataset sources and licenses.
+
+For projects requiring substantial computing resources, provide:
+
+- Tiny CPU-friendly version.
+- Full educational training configuration.
+- Google Colab-compatible notebook.
+- Resource requirements.
+
+Do not invent benchmark numbers or training metrics.
+
+============================================================
+13. WEBSITE DESIGN AND USER EXPERIENCE
+============================================================
+
+Create a visually exceptional educational website.
+
+The visual identity should feel like a combination of a modern
+research publication, interactive mathematics textbook and developer
+documentation platform.
+
+Avoid generic AI-generated SaaS landing-page aesthetics.
+
+Design direction:
+
+- Clean layouts
+- Strong typography
+- Excellent mathematical readability
+- Generous whitespace
+- Restrained color palette
+- Subtle borders
+- Purposeful animations
+- Original architecture diagrams
+- Clear information hierarchy
+- Consistent spacing
+- Professional dark and light themes
+
+Consider:
+
+- Geist or Inter for interface typography
+- A readable serif font for long educational passages if appropriate
+- JetBrains Mono for source code
+- KaTeX-compatible mathematical fonts
+
+Use a restrained palette with semantic colors.
+
+For example:
+
+- Blue for inputs
+- Purple for learned parameters
+- Green for activations
+- Orange for gradients
+- Red for loss or errors
+- Teal for outputs
+
+Maintain consistent semantic colors across diagrams.
+
+Do not rely on color alone to convey information.
+
+HOMEPAGE
+
+Include:
+
+- Website name and identity
+- Clear educational mission
+- Start learning button
+- Explore curriculum button
+- Interactive neural network demonstration
+- Structured learning roadmap
+- Featured interactive laboratories
+- Featured learning paths
+- Featured projects
+- Continue learning section
+- Search
+
+LESSON PAGE
+
+Desktop layout:
+
+- Collapsible curriculum sidebar
+- Main reading area
+- Right-side table of contents
+- Previous lesson navigation
+- Next lesson navigation
+- Progress indicator
+- Bookmarking
+- Reading time
+- Difficulty level
+- Prerequisite links
+
+Mobile layout:
+
+- Responsive navigation drawer
+- Readable formulas
+- Horizontally scrollable wide equations
+- Accessible code blocks
+- Touch-friendly visualizations
+- Responsive diagrams
+
+ADDITIONAL PAGES
+
+- Curriculum
+- Learning paths
+- Interactive labs
+- Projects
+- Mathematical reference
+- Architecture reference
+- Glossary
+- Research papers
+- Bookmarks
+- Learning progress
+- Search
+- About
+- References
+
+============================================================
+14. LEARNING FEATURES
+============================================================
+
+Implement:
+
+- Full-text search
+- Keyboard shortcut for search
+- Cross-linked concepts
+- Prerequisite navigation
+- Related lessons
+- Table of contents
+- Reading progress
+- Lesson completion tracking
+- Bookmarks
+- Continue learning
+- Local progress persistence
+- Export and import learning progress
+- Dark mode
+- Light mode
+- Font-size preferences
+- Reduced motion
+- Copyable equations
+- Downloadable code
+- Printable lessons
+- Glossary tooltips
+- Expandable mathematical derivations
+- Expandable hints
+- Exercise solutions
+- Reset progress with confirmation
+
+Provide multiple learning paths:
+
+1. Complete beginner
+2. Mathematics-first
+3. Implementation-first
+4. NLP and language modeling
+5. Transformers and LLMs
+6. Computer vision
+7. Generative AI and diffusion
+8. Backpropagation mastery
+9. Research preparation
+10. Revision and interview preparation
+
+The learning paths should reuse actual lessons and respect
+prerequisite dependencies.
+
+============================================================
+15. ASSESSMENT SYSTEM
+============================================================
+
+Each major lesson should contain meaningful assessment questions.
+
+Include:
+
+- Multiple-choice questions
+- Conceptual questions
+- Numerical problems
+- Tensor shape questions
+- Derivation exercises
+- Predict-the-output exercises
+- Find-the-bug exercises
+- Coding challenges
+- Architecture design questions
+
+For every question provide:
+
+- Correct answer
+- Explanation
+- Explanation of common incorrect choices
+- Progressive hints
+- Relevant revision lesson
+- Worked solution where appropriate
+
+Track local assessment progress.
+
+Create module-level mastery assessments.
+
+Avoid trivial questions that only test memorization.
+
+Assess whether the learner can reason, calculate, implement and debug.
+
+============================================================
+16. RESEARCH AND REFERENCE QUALITY
+============================================================
+
+Use credible primary sources wherever possible.
+
+Consult original research papers and authoritative documentation.
+
+Include relevant sources such as:
+
+- Learning Representations by Back-Propagating Errors
+- Long Short-Term Memory
+- Efficient Estimation of Word Representations in Vector Space
+- Distributed Representations of Words and Phrases
+- GloVe: Global Vectors for Word Representation
+- Sequence to Sequence Learning with Neural Networks
+- Neural Machine Translation by Jointly Learning to Align and Translate
+- Attention Is All You Need
+- BERT
+- GPT research papers
+- Layer Normalization
+- Adam
+- Deep Residual Learning for Image Recognition
+- Auto-Encoding Variational Bayes
+- Generative Adversarial Nets
+- Denoising Diffusion Probabilistic Models
+- Denoising Diffusion Implicit Models
+- High-Resolution Image Synthesis with Latent Diffusion Models
+- Classifier-Free Diffusion Guidance
+- Scalable Diffusion Models with Transformers
+
+Verify titles, authors, publication details and links.
+
+Do not fabricate references.
+
+Where internet access is unavailable, record references requiring
+verification and continue developing independently verifiable content.
+
+Create a dedicated research-paper reading section containing:
+
+- Original paper link
+- Background knowledge required
+- Problem addressed
+- Core contribution
+- Important equations
+- Architecture explanation
+- Experimental approach
+- Limitations
+- Related implementation lessons
+
+============================================================
+17. NUMERICAL AND MATHEMATICAL VALIDATION
+============================================================
+
+Educational correctness is critical.
+
+Create automated tests verifying:
+
+- Matrix operations
+- Broadcasting
+- Activation functions
+- Activation derivatives
+- Loss functions
+- Softmax numerical stability
+- Cross-entropy derivatives
+- Dense layer gradients
+- Convolution gradients
+- Pooling gradients
+- Embedding gradients
+- RNN gradients
+- BPTT gradients
+- LSTM gradients
+- GRU gradients
+- Attention gradients
+- Layer normalization gradients
+- Transformer gradients
+- VAE reparameterization gradients
+- Diffusion equations
+- Noise schedule calculations
+- Reverse sampling calculations
+
+Use finite-difference gradient checking on small deterministic
+examples.
+
+Compare manual gradients with framework autograd where dependencies
+are available.
+
+Use appropriate numerical tolerances.
+
+Test:
+
+- Normal inputs
+- Small inputs
+- Large logits
+- Repeated token IDs
+- Multiple time steps
+- Different batch sizes
+- Masked sequences
+- Boundary conditions
+
+Avoid nondifferentiable points when conducting finite-difference
+checks unless specifically demonstrating them.
+
+Clearly document which implementations have been executed and
+verified.
+
+Do not mark unexecuted examples as tested.
+
+============================================================
+18. WEBSITE TESTING
+============================================================
+
+Create automated validation for:
+
+- TypeScript correctness
+- Production builds
+- Linting
+- Broken internal links
+- Missing lessons
+- Missing prerequisites
+- Circular prerequisite dependencies
+- Invalid lesson metadata
+- Malformed mathematical expressions
+- Missing code files
+- Invalid code references
+- Empty content sections
+- Duplicate lesson IDs
+- Invalid navigation
+- Non-functional controls
+- Quiz answer validation
+- Progress persistence
+- Theme switching
+- Search functionality
+- Mobile navigation
+
+Use Playwright or equivalent browser testing.
+
+Visually inspect the website at representative screen sizes:
+
+- 360px
+- 390px
+- 768px
+- 1024px
+- 1440px
+- 1920px
+
+Check:
+
+- Overflow
+- Clipped diagrams
+- Unreadable formulas
+- Broken layouts
+- Incorrect dark-mode colors
+- Slow visualizations
+- Keyboard navigation
+- Accessibility
+- Mobile usability
+
+Target WCAG 2.2 AA accessibility where applicable.
+
+Optimize performance through:
+
+- Lazy loading
+- Code splitting
+- Static rendering
+- Web Workers
+- Efficient canvas rendering
+- Avoiding unnecessary rerenders
+- Loading Python execution environments only when requested
+
+============================================================
+19. SECURITY AND EXECUTION
+============================================================
+
+Run compatible educational Python examples in isolated browser
+workers where practical.
+
+Implement:
+
+- Execution cancellation
+- Time limits
+- Error reporting
+- Output limits
+- Reset functionality
+
+Do not execute arbitrary visitor-submitted code on an unrestricted
+server.
+
+Do not expose secrets or credentials.
+
+Do not embed private API keys.
+
+Avoid requiring accounts for core features.
+
+Do not automatically deploy to public hosting, purchase services or
+make external account changes without explicit authorization.
+
+Prepare the website for deployment and document the required steps.
+
+============================================================
+20. DEVELOPMENT STRATEGY
+============================================================
+
+Work in the following phases.
+
+PHASE 0 — PROJECT PLANNING
+
+- Inspect the existing repository.
+- Establish the technology stack.
+- Create the project documentation.
+- Define the complete curriculum.
+- Define prerequisite relationships.
+- Create the machine-readable lesson manifest.
+- Create the content quality checklist.
+- Create the implementation tracking system.
+
+Do not spend the entire session creating documentation.
+
+Proceed immediately to implementation.
+
+PHASE 1 — WEBSITE FOUNDATION
+
+- Initialize the application.
+- Build the design system.
+- Build the homepage.
+- Build the curriculum navigation.
+- Build the lesson renderer.
+- Implement mathematical rendering.
+- Implement code rendering.
+- Build learning progress functionality.
+- Implement search.
+- Implement responsive navigation.
+- Implement accessibility features.
+
+PHASE 2 — ESTABLISH THE CONTENT QUALITY STANDARD
+
+Fully implement three representative educational experiences:
+
+1. Backpropagation through a simple neural network.
+2. RNN and backpropagation through time.
+3. Scaled dot-product attention.
+
+These must include original explanations, derivations, numerical
+examples, functional visualizations, tested implementations and
+assessments.
+
+Use these as quality benchmarks for the rest of the platform.
+
+PHASE 3 — FOUNDATIONAL CURRICULUM
+
+Complete:
+
+- Introduction
+- Python
+- Linear algebra
+- Calculus
+- Probability
+- Regression
+- Neural networks
+- Backpropagation
+- Optimization
+
+PHASE 4 — PRIORITY SEQUENCE MODELING
+
+Complete:
+
+- Text representation
+- Word embeddings
+- RNN
+- BPTT
+- LSTM
+- GRU
+- Seq2Seq
+
+PHASE 5 — ATTENTION AND TRANSFORMERS
+
+Complete:
+
+- Attention
+- Transformer fundamentals
+- Transformer backpropagation
+- Transformer implementations
+- Mini GPT
+- Modern language models
+
+PHASE 6 — COMPUTER VISION AND GENERATIVE MODELS
+
+Complete:
+
+- CNN
+- Autoencoders
+- VAE
+- GAN
+- Diffusion models
+- U-Net
+- Latent diffusion
+- Diffusion Transformers
+
+PHASE 7 — ADVANCED TOPICS AND PROJECTS
+
+Complete:
+
+- Remaining architectures
+- Engineering topics
+- Research preparation
+- Practical projects
+- Downloadable notebooks
+- Architecture comparison tools
+- Reference pages
+- Glossary
+
+PHASE 8 — COMPLETE QUALITY ASSURANCE
+
+- Run mathematical validation.
+- Run implementation tests.
+- Run frontend tests.
+- Run production build.
+- Check every route.
+- Check every lesson.
+- Audit the curriculum.
+- Audit references.
+- Verify interactive controls.
+- Review mobile layouts.
+- Fix identified problems.
+- Complete deployment documentation.
+
+Continue moving through phases without waiting for approval between
+normal development phases.
+
+============================================================
+21. AUTONOMOUS WORKING INSTRUCTIONS
+============================================================
+
+You are authorized to make routine technical, design, educational and
+implementation decisions within this repository.
+
+Do not repeatedly ask me:
+
+- Which color scheme to use.
+- Which component to build next.
+- Which library to use for an ordinary feature.
+- Whether to continue to the next lesson.
+- Whether to implement the next module.
+- Whether to fix ordinary bugs.
+- Whether to run tests.
+
+Use independent judgment.
+
+When supported, use parallel subagents for independent areas such as:
+
+- Frontend engineering
+- Educational content
+- Mathematics verification
+- Python implementations
+- Interactive visualizations
+- Testing and accessibility
+
+Coordinate ownership of files carefully to prevent conflicts.
+
+Maintain consistent notation, design and educational standards across
+all contributors.
+
+Do not stop after generating a plan.
+
+Do not stop after creating the homepage.
+
+Do not stop after creating one module.
+
+Do not stop after creating a skeleton application.
+
+Do not present incomplete work as a completed website.
+
+Continue implementing substantial functionality and educational
+content throughout the available execution time.
+
+When encountering a technical issue:
+
+1. Investigate the cause.
+2. Attempt a reasonable fix.
+3. Validate the fix.
+4. Try an alternative if necessary.
+5. Continue independent work when one area is blocked.
+6. Document unresolved issues accurately.
+
+If approaching an execution or context limit:
+
+- Save all completed work.
+- Ensure the repository remains usable.
+- Update IMPLEMENTATION_STATUS.md.
+- Update NEXT_TASKS.md.
+- Record precisely what was completed.
+- Record which tests passed.
+- Record which tests could not run.
+- Record incomplete lessons.
+- Record unresolved problems.
+- Identify the exact next development task.
+
+Make it possible for a future Codex session to continue immediately.
+
+============================================================
+22. FINAL ACCEPTANCE CRITERIA
+============================================================
+
+The project can be considered fully complete only when:
+
+- The website builds successfully.
+- The website works on desktop and mobile.
+- The complete curriculum is accessible.
+- Every published lesson contains substantive educational content.
+- Every priority architecture has detailed explanations.
+- Major mathematical derivations are complete.
+- Backpropagation is explained for every major trainable architecture.
+- Educational implementations are available.
+- Pure Python demonstrations exist for core mechanisms.
+- NumPy implementations include manual gradients.
+- PyTorch equivalents are available.
+- Keras equivalents are available.
+- Interactive laboratories are functional.
+- Practical projects are available.
+- Exercises have meaningful solutions.
+- Prerequisite navigation works.
+- Search works.
+- Learning progress works.
+- Mathematical rendering works.
+- Code examples are synchronized with tested source files.
+- Automated tests pass where supported.
+- Remaining unverified items are explicitly identified.
+- References are documented.
+- Deployment instructions are complete.
+- There are no misleading completion indicators.
+
+The intended scale is approximately:
+
+- 28 comprehensive modules.
+- 200–300 or more substantive lessons.
+- 22 or more interactive laboratories.
+- 30 practical projects.
+- Hundreds of meaningful assessment questions.
+- Multiple complete architecture implementations.
+- A comprehensive mathematical reference.
+- A complete deep learning glossary.
+
+These are scope targets.
+
+Never sacrifice accuracy or educational quality merely to satisfy
+numerical targets.
+
+============================================================
+23. BEGIN DEVELOPMENT NOW
+============================================================
+
+Begin by examining the repository.
+
+Create the project structure and persistent documentation.
+
+Then immediately begin implementing the actual application and
+educational content.
+
+Prioritize correctness, intuitive teaching, mathematical depth,
+interactive learning and maintainable engineering.
+
+Build a resource that you would confidently recommend to someone
+who wants to understand deep learning from first principles and
+eventually become capable of implementing modern architectures
+independently.
+
+The ultimate measure of success is whether learners can explain,
+derive, implement, experiment with and debug the concepts themselves.
+
+Start working now.

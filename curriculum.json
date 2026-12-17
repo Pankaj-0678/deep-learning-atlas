@@ -1,0 +1,2718 @@
+[
+  {
+    "module": 1,
+    "title": "INTRODUCTION TO ARTIFICIAL INTELLIGENCE",
+    "topics": [
+      "What intelligence means in computational systems",
+      "Artificial intelligence",
+      "Machine learning",
+      "Deep learning",
+      "Traditional programming versus learning from data",
+      "Supervised learning",
+      "Unsupervised learning",
+      "Self-supervised learning",
+      "Reinforcement learning overview",
+      "Classification",
+      "Regression",
+      "Clustering",
+      "Generative modeling",
+      "Features and labels",
+      "Training, validation and testing",
+      "Parameters and hyperparameters",
+      "Generalization",
+      "Learning pipeline",
+      "History and evolution of neural networks"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "intro",
+        "module": 1,
+        "title": "How machines learn from examples",
+        "summary": "Teach a bike courier to predict delivery times, starting with a pencil and four receipts.",
+        "prerequisites": [],
+        "order": 1,
+        "minutes": 7,
+        "difficulty": "Beginner",
+        "labs": [],
+        "chapter": "1.1",
+        "content": "content/intro.md",
+        "objectives": [
+          "Identify features, labels and parameters",
+          "Choose a prediction task and decide what feedback a learner could receive"
+        ],
+        "implementations": [],
+        "exercises": [
+          "Which input could a courier use to predict arrival before leaving?",
+          "For the four rides, how many predictions miss by any amount under the two-minute rule?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "generalization"
+        ]
+      },
+      {
+        "id": "generalization",
+        "module": 1,
+        "title": "How to test a prediction fairly",
+        "summary": "Separate the examples used to fit a rule from the examples that judge it.",
+        "prerequisites": [
+          "intro"
+        ],
+        "order": 2,
+        "minutes": 6,
+        "difficulty": "Beginner",
+        "labs": [],
+        "chapter": "1.2",
+        "content": "content/generalization.md",
+        "objectives": [
+          "Design training, validation and test splits",
+          "Calculate mean absolute error and recognize leakage"
+        ],
+        "implementations": [],
+        "exercises": [
+          "A rider uploads three copies of each receipt. How should you split them?",
+          "Two validation rides have errors of −4 and +2 minutes. What is the mean absolute error?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "python",
+          "evaluation"
+        ]
+      }
+    ]
+  },
+  {
+    "module": 2,
+    "title": "PYTHON FOR DEEP LEARNING",
+    "topics": [
+      "Variables",
+      "Data types",
+      "Conditions",
+      "Loops",
+      "Functions",
+      "Lists",
+      "Dictionaries",
+      "Classes",
+      "Recursion",
+      "List comprehensions",
+      "Iterators",
+      "Basic debugging",
+      "NumPy arrays",
+      "Array indexing",
+      "Broadcasting",
+      "Vectorization",
+      "Random number generation",
+      "Matrix operations",
+      "Tensor shapes",
+      "Reshaping",
+      "Transposing",
+      "Batch dimensions",
+      "Floating-point precision",
+      "Numerical stability",
+      "Plotting and visualization"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "python",
+        "module": 2,
+        "title": "Your first prediction in Python",
+        "summary": "Turn a handwritten delivery rule into a program, one instruction at a time.",
+        "prerequisites": [
+          "generalization"
+        ],
+        "order": 1,
+        "minutes": 7,
+        "difficulty": "Beginner",
+        "labs": [],
+        "chapter": "2.1",
+        "content": "content/python.md",
+        "objectives": [
+          "Trace values through a loop and a function",
+          "Debug data types, indexing and a misplaced return"
+        ],
+        "implementations": [
+          "/examples/python-pure-python.py"
+        ],
+        "exercises": [
+          "What does [2, 4, 7][1] select?",
+          "Moving return total inside the loop yields 1 for gaps [1, 0, 0, 1]. Why?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "arrays",
+          "tokens"
+        ]
+      },
+      {
+        "id": "arrays",
+        "module": 2,
+        "title": "Reading shapes and broadcasting",
+        "summary": "Give every axis a meaning and catch a silent all-pairs calculation.",
+        "prerequisites": [
+          "python"
+        ],
+        "order": 2,
+        "minutes": 7,
+        "difficulty": "Beginner",
+        "labs": [],
+        "chapter": "2.2",
+        "content": "content/arrays.md",
+        "objectives": [
+          "Index a batch and preserve its axes",
+          "Predict broadcasting results and handle limited precision"
+        ],
+        "implementations": [
+          "/examples/arrays-numpy.py"
+        ],
+        "exercises": [
+          "Adding arrays shaped (3, 1) and (2,) produces which shape?",
+          "A prediction has shape (5, 1) and labels have shape (5,). Which subtraction keeps one error per sample in a column?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "python-objects",
+          "vectors",
+          "batched-dense"
+        ]
+      },
+      {
+        "id": "python-objects",
+        "module": 2,
+        "title": "Objects, iterators and recursion",
+        "summary": "Design a reusable measuring instrument for a stream of batches, then use a recursive function to walk a tree.",
+        "prerequisites": [
+          "arrays"
+        ],
+        "order": 3,
+        "minutes": 9,
+        "difficulty": "Beginner",
+        "labs": [],
+        "chapter": "2.3",
+        "content": "content/python-objects.md",
+        "objectives": [
+          "Keep separate state in Python objects",
+          "Handle uneven batches and exhausted iterators",
+          "Identify the stopping case in recursion"
+        ],
+        "implementations": [
+          "/examples/python-objects-pure-python.py"
+        ],
+        "exercises": [
+          "A batch of four records has mean error 1. A final batch of one has error 6. What is the mean across all records?",
+          "An iterator over three batches has already supplied one batch. How many batches does a loop over the same iterator receive?",
+          "Why does a recursive tree walk need a leaf case?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "autograd"
+        ]
+      }
+    ]
+  },
+  {
+    "module": 3,
+    "title": "LINEAR ALGEBRA",
+    "topics": [
+      "Scalars",
+      "Vectors",
+      "Matrices",
+      "Tensors",
+      "Vector addition",
+      "Scalar multiplication",
+      "Dot product",
+      "Element-wise multiplication",
+      "Outer product",
+      "Matrix-vector multiplication",
+      "Matrix-matrix multiplication",
+      "Matrix transpose",
+      "Identity matrices",
+      "Matrix inverse",
+      "Linear transformations",
+      "Basis vectors",
+      "Vector spaces",
+      "Linear independence",
+      "Rank",
+      "Determinants",
+      "Eigenvalues",
+      "Eigenvectors",
+      "Norms",
+      "Euclidean distance",
+      "Cosine similarity",
+      "Orthogonality",
+      "Projections",
+      "Singular value decomposition",
+      "Principal component analysis",
+      "Geometric interpretation of neural network layers"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "vectors",
+        "module": 3,
+        "title": "Vectors, dot products and outer products",
+        "summary": "Distinguish three multiplications by asking which pieces of information should survive.",
+        "prerequisites": [
+          "arrays"
+        ],
+        "order": 1,
+        "minutes": 6,
+        "difficulty": "Beginner",
+        "labs": [
+          1
+        ],
+        "chapter": "3.1",
+        "content": "content/vectors.md",
+        "objectives": [
+          "Interpret scalar, vector and tensor shapes",
+          "Compute a dot product and explain why an outer product keeps every pair"
+        ],
+        "implementations": [
+          "/examples/vectors-pure-python.py"
+        ],
+        "exercises": [
+          "Two column vectors have lengths 3 and 4. Which product can be formed directly?",
+          "The price vector is [2, 1]. Which change leaves its dot product with a trip unchanged?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "matrices"
+        ]
+      },
+      {
+        "id": "matrices",
+        "module": 3,
+        "title": "A matrix is a collection of rules",
+        "summary": "Predict two quantities for three trips and explain every dimension of the calculation.",
+        "prerequisites": [
+          "vectors"
+        ],
+        "order": 2,
+        "minutes": 7,
+        "difficulty": "Beginner",
+        "labs": [
+          1
+        ],
+        "chapter": "3.2",
+        "content": "content/matrices.md",
+        "objectives": [
+          "Calculate a matrix product and its transpose",
+          "Recognize a linear transformation and the information it discards"
+        ],
+        "implementations": [
+          "/examples/matrices-numpy.py"
+        ],
+        "exercises": [
+          "A 4 × 3 matrix acts on five examples stored as columns of length 3. What is the output shape?",
+          "What happens to the output if both columns of W are identical and input [1, 0] becomes [0, 1]?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "geometry",
+          "convolution"
+        ]
+      },
+      {
+        "id": "geometry",
+        "module": 3,
+        "title": "Distance, direction and projection",
+        "summary": "Choose a measure of similarity and recover the part of a vector pointing along another.",
+        "prerequisites": [
+          "matrices"
+        ],
+        "order": 3,
+        "minutes": 6,
+        "difficulty": "Beginner",
+        "labs": [],
+        "chapter": "3.3",
+        "content": "content/geometry.md",
+        "objectives": [
+          "Compute length, Euclidean distance and cosine similarity",
+          "Derive a projection by requiring a perpendicular residual"
+        ],
+        "implementations": [
+          "/examples/geometry-pure-python.py"
+        ],
+        "exercises": [
+          "Which point lies in the same direction as (3, 4) but is five units away?",
+          "Project (4, 2) onto the line through (1, 1). What is the projection?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "pca",
+          "derivatives",
+          "embeddings"
+        ]
+      },
+      {
+        "id": "pca",
+        "module": 3,
+        "title": "Find a useful axis with PCA",
+        "summary": "Choose a one-number description of two measurements and reconstruct the patterns it preserves.",
+        "prerequisites": [
+          "geometry"
+        ],
+        "order": 4,
+        "minutes": 7,
+        "difficulty": "Beginner",
+        "labs": [],
+        "chapter": "3.4",
+        "content": "content/pca.md",
+        "objectives": [
+          "Explain eigenvectors and singular values geometrically",
+          "Derive a principal direction by maximizing retained squared length",
+          "Check a low-rank reconstruction"
+        ],
+        "implementations": [
+          "/examples/pca-numpy.py"
+        ],
+        "exercises": [
+          "A centered table has singular values 6 and 2. What fraction of squared variation lies along the first principal direction?",
+          "A library returns the negative of your first principal direction. What changes if you recompute the scores and reconstruct?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": []
+      }
+    ]
+  },
+  {
+    "module": 4,
+    "title": "CALCULUS",
+    "topics": [
+      "Functions",
+      "Graphs",
+      "Slopes",
+      "Limits",
+      "Derivatives",
+      "Understanding derivatives geometrically",
+      "Power rule",
+      "Product rule",
+      "Quotient rule",
+      "Chain rule",
+      "Partial derivatives",
+      "Multivariable calculus",
+      "Gradients",
+      "Directional derivatives",
+      "Gradient vectors",
+      "Jacobian matrices",
+      "Hessian matrices",
+      "Vector-Jacobian products",
+      "Jacobian-vector products",
+      "Matrix calculus",
+      "Derivatives of matrix multiplication",
+      "Derivatives of common neural network operations",
+      "Numerical differentiation",
+      "Gradient checking",
+      "Taylor series intuition"
+    ],
+    "assessment": [
+      "difference",
+      "adjoint",
+      "valley"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "derivatives",
+        "module": 4,
+        "title": "From a slope to a derivative",
+        "summary": "Estimate how a small change affects an output and derive rules for connected calculations.",
+        "prerequisites": [
+          "geometry"
+        ],
+        "order": 1,
+        "minutes": 7,
+        "difficulty": "Beginner",
+        "labs": [
+          2
+        ],
+        "chapter": "4.1",
+        "content": "content/derivatives.md",
+        "objectives": [
+          "Obtain a derivative from shrinking intervals",
+          "Apply product, quotient and chain rules and check the result numerically"
+        ],
+        "implementations": [
+          "/examples/derivatives-pure-python.py"
+        ],
+        "exercises": [
+          "For f(x) = x² at x = 3, what is the forward slope using a step of 0.2?",
+          "If g(x) = (3x − 1)², what is its derivative at x = 1?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "gradients"
+        ]
+      },
+      {
+        "id": "gradients",
+        "module": 4,
+        "title": "Gradients, Jacobians and paths",
+        "summary": "Track how several inputs affect one score, then reverse a calculation with several outputs.",
+        "prerequisites": [
+          "derivatives"
+        ],
+        "order": 2,
+        "minutes": 6,
+        "difficulty": "Beginner",
+        "labs": [
+          2
+        ],
+        "chapter": "4.2",
+        "content": "content/gradients.md",
+        "objectives": [
+          "Calculate partial and directional derivatives",
+          "Distinguish a Jacobian-vector product from reverse accumulation"
+        ],
+        "implementations": [
+          "/examples/gradients-pure-python.py"
+        ],
+        "exercises": [
+          "At x = 2, y = 3, what is the gradient of xy + y² in x,y order?",
+          "A function maps 3 inputs to 2 outputs. What shape is its Jacobian and how many components return from one scalar loss?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "curvature",
+          "probability"
+        ]
+      },
+      {
+        "id": "curvature",
+        "module": 4,
+        "title": "When a slope misleads",
+        "summary": "Use Taylor approximations and a Hessian to predict how a loss bends, then tell a saddle from a minimum.",
+        "prerequisites": [
+          "gradients"
+        ],
+        "order": 3,
+        "minutes": 14,
+        "difficulty": "Beginner",
+        "labs": [
+          24
+        ],
+        "chapter": "4.3",
+        "content": "content/curvature.md",
+        "objectives": [
+          "Build first- and second-order Taylor predictions along a chosen direction.",
+          "Derive a Hessian-vector product and check it with small perturbations.",
+          "Explain why a zero gradient can occur at both a saddle and a global minimum."
+        ],
+        "implementations": [
+          "/examples/curvature-numpy.py"
+        ],
+        "exercises": [
+          "At (2, 3) the loss is 4, the slope along a chosen unit vector is −13.6 and the curvature is 19.28. What is the second-order prediction after a step of 0.1?",
+          "For a scalar loss with six parameters, what are the shapes of Hv and vᵀHv when v is a column?",
+          "At the origin, changing either gain alone leaves the loss fixed. Which check proves this point is a saddle?",
+          "You replace v by 2v without changing t. What happens to the second-order correction?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": []
+      }
+    ]
+  },
+  {
+    "module": 5,
+    "title": "PROBABILITY AND INFORMATION THEORY",
+    "topics": [
+      "Random variables",
+      "Probability distributions",
+      "Conditional probability",
+      "Joint probability",
+      "Independence",
+      "Bayes theorem",
+      "Expectation",
+      "Variance",
+      "Standard deviation",
+      "Covariance",
+      "Bernoulli distribution",
+      "Categorical distribution",
+      "Gaussian distribution",
+      "Multivariate Gaussian distribution",
+      "Sampling",
+      "Maximum likelihood estimation",
+      "Log likelihood",
+      "Maximum a posteriori estimation",
+      "Entropy",
+      "Cross entropy",
+      "KL divergence",
+      "Jensen's inequality",
+      "Mutual information",
+      "Bayesian intuition",
+      "Markov chains",
+      "Reparameterization",
+      "Monte Carlo estimation"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "probability",
+        "module": 5,
+        "title": "Reasoning with uncertain outcomes",
+        "summary": "Use a small table to reason about rain and late deliveries, then turn odds into expected costs.",
+        "prerequisites": [
+          "gradients"
+        ],
+        "order": 1,
+        "minutes": 7,
+        "difficulty": "Beginner",
+        "labs": [],
+        "chapter": "5.1",
+        "content": "content/probability.md",
+        "objectives": [
+          "Distinguish joint and conditional probabilities",
+          "Reverse a condition with Bayes' rule and compute expectation and variance"
+        ],
+        "implementations": [
+          "/examples/probability-pure-python.py"
+        ],
+        "exercises": [
+          "Among the 100 trips below, which fraction estimates rain given an on-time trip?",
+          "A late delivery costs 5 coins and occurs with probability 0.2. What is the expected penalty per trip?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "information"
+        ]
+      },
+      {
+        "id": "information",
+        "module": 5,
+        "title": "Why a confident mistake costs more",
+        "summary": "Turn assigned probabilities into a score that adds across observations.",
+        "prerequisites": [
+          "probability"
+        ],
+        "order": 2,
+        "minutes": 7,
+        "difficulty": "Beginner",
+        "labs": [],
+        "chapter": "5.2",
+        "content": "content/information.md",
+        "objectives": [
+          "Use logarithms to derive negative log likelihood",
+          "Separate entropy, cross-entropy and KL divergence"
+        ],
+        "implementations": [
+          "/examples/information-pure-python.py"
+        ],
+        "exercises": [
+          "Four independent outcomes each receive probability 0.5. What is their joint probability?",
+          "The true distribution is (0.75, 0.25). Which forecast minimizes expected log loss?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "regression",
+          "vae"
+        ]
+      }
+    ]
+  },
+  {
+    "module": 6,
+    "title": "BUILDING THE FIRST LEARNING MODEL",
+    "topics": [
+      "Linear regression from scratch",
+      "Prediction errors",
+      "Mean squared error",
+      "Cost functions",
+      "Gradient descent",
+      "Learning rate",
+      "Parameter updates",
+      "Logistic regression",
+      "Binary classification",
+      "Decision boundaries",
+      "Logistic regression gradients",
+      "Multiclass classification",
+      "Softmax",
+      "Cross entropy",
+      "Complete softmax cross-entropy derivative",
+      "Numerical stability",
+      "Log-sum-exp trick"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "regression",
+        "module": 6,
+        "title": "Fit a line by gradient descent",
+        "summary": "Learn a slope and an intercept by tracing a complete update on two examples.",
+        "prerequisites": [
+          "information"
+        ],
+        "order": 1,
+        "minutes": 8,
+        "difficulty": "Beginner",
+        "labs": [
+          3
+        ],
+        "chapter": "6.1",
+        "content": "content/regression.md",
+        "objectives": [
+          "Derive both mean squared error gradients",
+          "Implement simultaneous updates and check a held-out prediction"
+        ],
+        "implementations": [
+          "/examples/regression-pure-python.py",
+          "/examples/regression-numpy.py"
+        ],
+        "exercises": [
+          "Two errors are −2 and +2. Which gradients must cancel?",
+          "If the gradient of a weight is −3, the current weight is 2 and the rate is 0.1, what is the next weight?"
+        ],
+        "projects": [
+          "fit-line"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "logistic"
+        ]
+      },
+      {
+        "id": "logistic",
+        "module": 6,
+        "title": "Turn a score into a probability",
+        "summary": "Predict whether a delivery is late and derive the binary classification gradient.",
+        "prerequisites": [
+          "regression"
+        ],
+        "order": 2,
+        "minutes": 6,
+        "difficulty": "Beginner",
+        "labs": [],
+        "chapter": "6.2",
+        "content": "content/logistic.md",
+        "objectives": [
+          "Connect log odds to the sigmoid and its decision boundary",
+          "Derive binary cross-entropy gradients and implement a stable loss"
+        ],
+        "implementations": [
+          "/examples/logistic-pure-python.py"
+        ],
+        "exercises": [
+          "With score z = 2x − 6 and threshold 0.5, where is the decision boundary?",
+          "At score 0 and label 1, which is the derivative of the loss with respect to the score?"
+        ],
+        "projects": [
+          "classify-weather"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "softmax",
+          "gan",
+          "evaluation"
+        ]
+      },
+      {
+        "id": "softmax",
+        "module": 6,
+        "title": "Softmax and the cross-entropy gradient",
+        "summary": "Normalize competing scores, handle large logits and derive the full probability Jacobian.",
+        "prerequisites": [
+          "logistic"
+        ],
+        "order": 3,
+        "minutes": 9,
+        "difficulty": "Beginner",
+        "labs": [],
+        "chapter": "6.3",
+        "content": "content/softmax.md",
+        "objectives": [
+          "Compute a stable softmax and log loss",
+          "Derive both the general backward pass and predictions minus targets"
+        ],
+        "implementations": [
+          "/examples/softmax-pure-python.py",
+          "/examples/softmax-numpy.py"
+        ],
+        "exercises": [
+          "All three logits increase by 100. What happens to the probabilities?",
+          "The probabilities are (0.2, 0.5, 0.3). The last class is correct. What gradient reaches the three logits?",
+          "Two examples use a mean loss. Each has first-class probability 0.4 and label in the second class. What is each first-logit derivative?"
+        ],
+        "projects": [
+          "read-digits"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "neural-networks",
+          "word2vec",
+          "rnn",
+          "attention",
+          "language"
+        ]
+      }
+    ]
+  },
+  {
+    "module": 7,
+    "title": "NEURAL NETWORK FUNDAMENTALS",
+    "topics": [
+      "Biological inspiration and limitations of the analogy",
+      "Artificial neurons",
+      "Perceptron",
+      "Weights and biases",
+      "Weighted sums",
+      "Activation functions",
+      "Step function",
+      "Sigmoid",
+      "Tanh",
+      "ReLU",
+      "Leaky ReLU",
+      "ELU",
+      "GELU",
+      "SiLU",
+      "Swish",
+      "Softplus",
+      "Activation derivatives",
+      "Linear separability",
+      "XOR problem",
+      "Hidden layers",
+      "Multilayer perceptrons",
+      "Universal approximation theorem intuition",
+      "Forward propagation",
+      "Output layers",
+      "Batch processing",
+      "Computational complexity"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "neural-networks",
+        "module": 7,
+        "title": "Why a network needs hidden layers",
+        "summary": "Build a two-layer network for an alarm that sounds when two switches disagree.",
+        "prerequisites": [
+          "softmax"
+        ],
+        "order": 1,
+        "minutes": 8,
+        "difficulty": "Beginner",
+        "labs": [
+          4
+        ],
+        "chapter": "7.1",
+        "content": "content/neural-networks.md",
+        "objectives": [
+          "Prove why one straight boundary cannot solve XOR",
+          "Construct hidden features and track a forward pass through a dense layer"
+        ],
+        "implementations": [
+          "/examples/neural-networks-pure-python.py",
+          "/examples/neural-networks-numpy.py"
+        ],
+        "exercises": [
+          "What does the example network return at (1, 1)?",
+          "A dense layer maps 3 inputs to 5 outputs with biases. How many trainable numbers?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "activations",
+          "backprop"
+        ]
+      },
+      {
+        "id": "activations",
+        "module": 7,
+        "title": "How activations pass gradients",
+        "summary": "Compare hard cutoffs and smooth gates by following one incoming sensitivity through each.",
+        "prerequisites": [
+          "neural-networks"
+        ],
+        "order": 2,
+        "minutes": 7,
+        "difficulty": "Beginner",
+        "labs": [
+          6
+        ],
+        "chapter": "7.2",
+        "content": "content/activations.md",
+        "objectives": [
+          "Derive the tanh and softplus slopes",
+          "Diagnose saturation and inactive ReLU units"
+        ],
+        "implementations": [
+          "/examples/activations-pure-python.py"
+        ],
+        "exercises": [
+          "A tanh unit outputs 0.8. Its upstream loss derivative is 5. What derivative reaches its input?",
+          "A unit sees only negative scores. Which activation here passes the same positive slope for all of them?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "initialization"
+        ]
+      }
+    ]
+  },
+  {
+    "module": 8,
+    "title": "BACKPROPAGATION MASTERCLASS",
+    "topics": [
+      "What learning actually means",
+      "Why gradients are needed",
+      "What a gradient represents",
+      "Computational graphs",
+      "Local derivatives",
+      "Upstream gradients",
+      "Downstream gradients",
+      "Chain rule",
+      "Reverse-mode differentiation",
+      "Forward-mode differentiation",
+      "Gradient accumulation",
+      "Branching computational graphs",
+      "Shared parameters",
+      "Matrix derivatives",
+      "Bias gradients",
+      "Weight gradients",
+      "Input gradients",
+      "Activation gradients",
+      "Loss gradients",
+      "Single-neuron backpropagation",
+      "Single-hidden-layer backpropagation",
+      "Deep-network backpropagation",
+      "Batched backpropagation",
+      "Gradient checking",
+      "Finite differences",
+      "Automatic differentiation",
+      "Building a miniature scalar autograd engine",
+      "Building a miniature tensor autograd engine",
+      "Comparing manual gradients with framework gradients"
+    ],
+    "assessment": [
+      "shared",
+      "broadcast",
+      "gates",
+      "accumulation"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "backprop",
+        "module": 8,
+        "title": "Backpropagation through a small network",
+        "summary": "Trace a prediction error through two layers, then check each gradient by perturbing a single weight.",
+        "prerequisites": [
+          "neural-networks"
+        ],
+        "order": 1,
+        "minutes": 19,
+        "difficulty": "Intermediate",
+        "labs": [
+          5
+        ],
+        "chapter": "8.1",
+        "content": "content/backprop.md",
+        "objectives": [
+          "Read a computational graph in both directions.",
+          "Derive weight, bias and input gradients for a batch.",
+          "Detect a wrong gradient before it spoils training."
+        ],
+        "implementations": [
+          "/examples/backprop-pure-python.py",
+          "/examples/backprop-numpy.py",
+          "/examples/backprop-pytorch.py",
+          "/examples/backprop-keras.py"
+        ],
+        "exercises": [
+          "At the starting point we increase w by 0.001, holding everything else fixed. How much does loss change to first order?",
+          "A shared bias reaches the loss along two paths with contributions +3 and −5. What gradient should the optimizer receive?",
+          "With 4 output features, 3 input features and 7 examples as columns, which expression gives the weight gradient?",
+          "At w = b = 0 and x = 2, a centered check of dL/dw disagrees with the chosen backward value of zero. What should you inspect first?",
+          "The two readings contribute +1 and −2 to the output bias gradient before averaging. What happens to c under gradient descent with rate 0.01?"
+        ],
+        "projects": [
+          "learn-xor"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "autograd",
+          "batched-dense",
+          "optimization",
+          "convolution",
+          "embeddings",
+          "rnn",
+          "attention",
+          "autoencoder",
+          "gan",
+          "diffusion",
+          "research"
+        ]
+      },
+      {
+        "id": "autograd",
+        "module": 8,
+        "title": "Build automatic differentiation from scalar operations",
+        "summary": "Record a tiny program as it runs and collect every derivative, including paths through a reused intermediate.",
+        "prerequisites": [
+          "backprop",
+          "python-objects"
+        ],
+        "order": 2,
+        "minutes": 10,
+        "difficulty": "Intermediate",
+        "labs": [],
+        "chapter": "8.2",
+        "content": "content/autograd.md",
+        "objectives": [
+          "Compare forward and reverse differentiation",
+          "Build an ordered graph with local rates",
+          "Validate shared-edge accumulation numerically"
+        ],
+        "implementations": [
+          "/examples/autograd-pure-python.py"
+        ],
+        "exercises": [
+          "At x = 2, let a = x × x and L = a + a. What derivative reaches x?",
+          "A graph uses a shared intermediate twice. What should be deduplicated?",
+          "A program produces one scalar loss from 1,000 weights. Which method obtains every partial derivative in one reverse traversal?"
+        ],
+        "projects": [
+          "scalar-engine"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "tensor-autograd"
+        ]
+      },
+      {
+        "id": "tensor-autograd",
+        "module": 8,
+        "title": "A tensor autograd engine with broadcasting",
+        "summary": "Replace scalar edges with functions that send array gradients back to the right shape.",
+        "prerequisites": [
+          "autograd"
+        ],
+        "order": 3,
+        "minutes": 9,
+        "difficulty": "Intermediate",
+        "labs": [],
+        "chapter": "8.3",
+        "content": "content/tensor-autograd.md",
+        "objectives": [
+          "Derive reverse rules for broadcasting, products and reductions",
+          "Implement a NumPy graph engine and compare it with explicit derivatives"
+        ],
+        "implementations": [
+          "/examples/tensor-autograd-numpy.py"
+        ],
+        "exercises": [
+          "An input shaped (2, 1) is broadcast across three columns. What happens to an upstream table shaped (2, 3)?",
+          "A and B have shapes (2, 4) and (4, 3). For Z = AB, which expression sends upstream G back to B?",
+          "Why does this engine reject a multi-element root for backward()?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": []
+      },
+      {
+        "id": "batched-dense",
+        "module": 8,
+        "title": "When two outputs disagree about a hidden weight",
+        "summary": "Backpropagate through three hidden units and two outputs, then reproduce the same update with unequal pieces of a batch.",
+        "prerequisites": [
+          "backprop",
+          "arrays"
+        ],
+        "order": 4,
+        "minutes": 19,
+        "difficulty": "Intermediate",
+        "labs": [
+          23
+        ],
+        "chapter": "8.4",
+        "content": "content/batched-dense.md",
+        "objectives": [
+          "Distinguish cancellation across outputs from a closed ReLU gate",
+          "Compute every parameter and input gradient with column batches",
+          "Reconcile framework layouts and accumulate unequal batches correctly"
+        ],
+        "implementations": [
+          "/examples/batched-dense-pure-python.py",
+          "/examples/batched-dense-numpy.py",
+          "/examples/batched-dense-pytorch.py",
+          "/examples/batched-dense-keras.py"
+        ],
+        "exercises": [
+          "For example 1 both output errors are +1. Why is the first hidden score's gradient zero?",
+          "With 7 inputs, 4 hidden units, 2 outputs and 5 examples as columns, what is the shape of U transposed times D?",
+          "A programmer computes dy = error / error.size and then dc = dy.mean(axis=1, keepdims=True). What happens to the first output bias gradient here?",
+          "A second run splits five examples into groups of four and one. The local mean gradients for one weight are −2 and +3. What is the full gradient at the same weights?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": []
+      }
+    ]
+  },
+  {
+    "module": 9,
+    "title": "OPTIMIZATION AND TRAINING",
+    "topics": [
+      "Batch gradient descent",
+      "Stochastic gradient descent",
+      "Mini-batch gradient descent",
+      "Momentum",
+      "Nesterov momentum",
+      "AdaGrad",
+      "RMSProp",
+      "Adam",
+      "AdamW",
+      "Bias correction",
+      "Learning rate schedules",
+      "Warmup",
+      "Cosine annealing",
+      "Gradient clipping",
+      "Weight decay",
+      "Loss landscapes",
+      "Saddle points",
+      "Local minima",
+      "Vanishing gradients",
+      "Exploding gradients",
+      "Xavier initialization",
+      "He initialization",
+      "Batch normalization",
+      "Layer normalization",
+      "RMS normalization",
+      "Dropout",
+      "L1 and L2 regularization",
+      "Early stopping",
+      "Overfitting",
+      "Underfitting",
+      "Bias-variance tradeoff",
+      "Hyperparameter tuning",
+      "Training diagnostics",
+      "Reproducibility"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "optimization",
+        "module": 9,
+        "title": "From gradient descent to AdamW",
+        "summary": "Test update rules on a loss whose optimum you can see and diagnose an overshoot.",
+        "prerequisites": [
+          "backprop"
+        ],
+        "order": 1,
+        "minutes": 7,
+        "difficulty": "Intermediate",
+        "labs": [
+          3
+        ],
+        "chapter": "9.1",
+        "content": "content/optimization.md",
+        "objectives": [
+          "Derive a stable range of step sizes for a quadratic",
+          "Compute momentum, Adam bias correction and decoupled weight decay"
+        ],
+        "implementations": [
+          "/examples/optimization-pure-python.py"
+        ],
+        "exercises": [
+          "On the worked loss, rate 2 starts at w = 5. Where is w after two ordinary gradient steps?",
+          "With first gradient 4 and β₁ = 0.9, what is the first corrected mean in Adam?"
+        ],
+        "projects": [
+          "descent-race"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "regularization"
+        ]
+      },
+      {
+        "id": "regularization",
+        "module": 9,
+        "title": "Overfitting, dropout and an honest stopping rule",
+        "summary": "Distinguish a model that has memorized its data from one that has barely learned.",
+        "prerequisites": [
+          "optimization"
+        ],
+        "order": 2,
+        "minutes": 7,
+        "difficulty": "Intermediate",
+        "labs": [],
+        "chapter": "9.2",
+        "content": "content/regularization.md",
+        "objectives": [
+          "Diagnose training and validation curves",
+          "Derive inverted dropout and its backward mask"
+        ],
+        "implementations": [
+          "/examples/regularization-pure-python.py"
+        ],
+        "exercises": [
+          "A feature has value 6 and keep probability 0.75. What values can inverted dropout produce during training?",
+          "Training error keeps dropping while validation error rises repeatedly. What is a useful first response?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "normalization"
+        ]
+      },
+      {
+        "id": "normalization",
+        "module": 9,
+        "title": "The hidden paths in normalization",
+        "summary": "Trace how one feature changes its neighbors when a layer uses a shared mean and scale.",
+        "prerequisites": [
+          "regularization"
+        ],
+        "order": 3,
+        "minutes": 7,
+        "difficulty": "Intermediate",
+        "labs": [],
+        "chapter": "9.3",
+        "content": "content/normalization.md",
+        "objectives": [
+          "Choose normalization axes for batch, layer and RMS normalization",
+          "Derive and test gradients through centering and scaling"
+        ],
+        "implementations": [
+          "/examples/normalization-numpy.py"
+        ],
+        "exercises": [
+          "If all features of one example increase by the same amount before layer normalization, what changes?",
+          "For an ordinary dense batch shaped (examples, features), which values enter the mean for layer normalization?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "initialization"
+        ]
+      },
+      {
+        "id": "initialization",
+        "module": 9,
+        "title": "Keep deep signals in range",
+        "summary": "Choose an initialization scale, locate vanishing gradients and clip an unusually large update direction.",
+        "prerequisites": [
+          "normalization",
+          "activations"
+        ],
+        "order": 4,
+        "minutes": 9,
+        "difficulty": "Intermediate",
+        "labs": [],
+        "chapter": "9.4",
+        "content": "content/initialization.md",
+        "objectives": [
+          "Derive Xavier and He initialization scales from squared signal size",
+          "Distinguish clipping, learning-rate schedules and numerical repairs"
+        ],
+        "implementations": [
+          "/examples/initialization-numpy.py"
+        ],
+        "exercises": [
+          "For a ReLU layer with 128 inputs, what standard deviation does the fan-in He rule use?",
+          "A gradient (6, 8) is globally clipped to norm 5. What vector reaches the optimizer?",
+          "Early hidden-layer gradients are nearly zero while later layers have large gradients. What diagnostic is most informative?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": []
+      }
+    ]
+  },
+  {
+    "module": 10,
+    "title": "CONVOLUTIONAL NEURAL NETWORKS",
+    "topics": [
+      "Image representation",
+      "Pixels and color channels",
+      "Flattening images",
+      "Limitations of dense networks",
+      "Filters and kernels",
+      "Cross-correlation versus convolution",
+      "Feature maps",
+      "Stride",
+      "Padding",
+      "Dilation",
+      "Multiple input channels",
+      "Multiple output channels",
+      "Pooling",
+      "Receptive fields",
+      "Parameter sharing",
+      "Convolution output dimensions",
+      "Convolution forward propagation",
+      "Convolution input gradients",
+      "Convolution kernel gradients",
+      "Convolution bias gradients",
+      "Max-pooling backpropagation",
+      "Average-pooling backpropagation",
+      "Transposed convolution",
+      "Depthwise separable convolution",
+      "Residual connections",
+      "LeNet",
+      "AlexNet",
+      "VGG",
+      "Inception",
+      "ResNet",
+      "DenseNet",
+      "EfficientNet",
+      "Image classification",
+      "Object detection fundamentals",
+      "Image segmentation",
+      "U-Net",
+      "Transfer learning",
+      "Data augmentation"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "convolution",
+        "module": 10,
+        "title": "A filter that moves across an image",
+        "summary": "Find a vertical edge, count the work and send a loss back through overlapping windows.",
+        "prerequisites": [
+          "backprop",
+          "matrices"
+        ],
+        "order": 1,
+        "minutes": 7,
+        "difficulty": "Intermediate",
+        "labs": [
+          7
+        ],
+        "chapter": "10.1",
+        "content": "content/convolution.md",
+        "objectives": [
+          "Predict output size from the window geometry",
+          "Derive input, kernel and bias gradients",
+          "Route gradients through pooling"
+        ],
+        "implementations": [
+          "/examples/convolution-numpy.py"
+        ],
+        "exercises": [
+          "Two adjacent windows on [1, 3, 2] use weights [−1, 1]. Their output gradients are 2 and 5. What reaches the middle pixel?",
+          "An 8 × 8 input has three channels. Four 3 × 3 filters each have one bias. How many parameters?"
+        ],
+        "projects": [
+          "stripe-cnn"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "patches"
+        ]
+      }
+    ]
+  },
+  {
+    "module": 11,
+    "title": "TEXT REPRESENTATION",
+    "topics": [
+      "What makes language difficult",
+      "Text preprocessing",
+      "Vocabulary",
+      "Character tokenization",
+      "Word tokenization",
+      "Subword tokenization",
+      "Byte Pair Encoding",
+      "WordPiece",
+      "Unigram tokenization",
+      "Special tokens",
+      "Padding",
+      "Truncation",
+      "Attention masks",
+      "One-hot encoding",
+      "Bag of words",
+      "N-grams",
+      "TF-IDF",
+      "Sparse representations",
+      "Limitations of traditional representations"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "tokens",
+        "module": 11,
+        "title": "How to turn text into numbers",
+        "summary": "Decide which distinctions a text model should keep, then tokenize and batch short messages.",
+        "prerequisites": [
+          "python"
+        ],
+        "order": 1,
+        "minutes": 8,
+        "difficulty": "Intermediate",
+        "labs": [
+          13
+        ],
+        "chapter": "11.1",
+        "content": "content/tokens.md",
+        "objectives": [
+          "Trace a byte pair encoding merge",
+          "Build token IDs and padding masks",
+          "Identify what a bag of words loses"
+        ],
+        "implementations": [
+          "/examples/tokens-pure-python.py"
+        ],
+        "exercises": [
+          "Which representation always gives the same result for “dogs chase cats” and “cats chase dogs” with this simple split?",
+          "A three-token sequence is padded to five tokens. With 1 for valid positions, what is its right-padding mask?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "embeddings",
+          "language"
+        ]
+      }
+    ]
+  },
+  {
+    "module": 12,
+    "title": "WORD EMBEDDINGS — EXTENSIVE COVERAGE",
+    "topics": [
+      "Why words need numerical representations",
+      "Problems with one-hot encoding",
+      "Distributional hypothesis",
+      "Semantic similarity",
+      "Dense vector representations",
+      "Embedding spaces",
+      "Embedding matrix",
+      "Embedding lookup",
+      "Relationship between one-hot vectors and embedding lookup",
+      "Random initialization",
+      "Learning embeddings through gradient descent",
+      "Sparse embedding gradients",
+      "Repeated token gradient accumulation",
+      "Cosine similarity",
+      "Euclidean distance",
+      "Nearest neighbors",
+      "Word analogies and their limitations",
+      "Word2Vec",
+      "Continuous Bag of Words",
+      "Skip-gram",
+      "Context windows",
+      "Training pair generation",
+      "Full softmax",
+      "Negative sampling",
+      "Hierarchical softmax",
+      "Noise distributions",
+      "GloVe",
+      "Co-occurrence matrices",
+      "FastText",
+      "Subword embeddings",
+      "Static embeddings",
+      "Contextual embeddings",
+      "Out-of-vocabulary words",
+      "Embedding visualization using PCA and t-SNE",
+      "Limitations of dimensionality reduction",
+      "Embedding bias",
+      "Embedding evaluation",
+      "Embedding lookup",
+      "CBOW",
+      "Skip-gram",
+      "Softmax-based Word2Vec",
+      "Negative sampling"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "embeddings",
+        "module": 12,
+        "title": "Embedding lookup and repeated words",
+        "summary": "Learn what a lookup table means and trace the gradient into each selected row.",
+        "prerequisites": [
+          "tokens",
+          "geometry",
+          "backprop"
+        ],
+        "order": 1,
+        "minutes": 9,
+        "difficulty": "Intermediate",
+        "labs": [
+          8
+        ],
+        "chapter": "12.1",
+        "content": "content/embeddings.md",
+        "objectives": [
+          "Show that an embedding lookup equals a one-hot matrix product",
+          "Accumulate repeated-token gradients",
+          "Interpret cosine neighbors cautiously"
+        ],
+        "implementations": [
+          "/examples/embeddings-pure-python.py",
+          "/examples/embeddings-numpy.py"
+        ],
+        "exercises": [
+          "IDs 2, 0, 2 receive gradients [1, 3], [2, 1], [−1, 4]. Which gradient reaches row 2?",
+          "A vocabulary has 50 words, width 6, batch size 4 and 9 positions each. What shape does an ordinary batch-first lookup return?"
+        ],
+        "projects": [
+          "similarity-search"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "word2vec"
+        ]
+      },
+      {
+        "id": "word2vec",
+        "module": 12,
+        "title": "Learn embeddings by predicting context",
+        "summary": "Build Skip-gram and CBOW examples from a miniature corpus and derive negative sampling.",
+        "prerequisites": [
+          "embeddings",
+          "softmax"
+        ],
+        "order": 2,
+        "minutes": 10,
+        "difficulty": "Intermediate",
+        "labs": [
+          8
+        ],
+        "chapter": "12.2",
+        "content": "content/word2vec.md",
+        "objectives": [
+          "Create training windows without crossing sentence boundaries",
+          "Compute gradients for both input and output tables",
+          "Distinguish full softmax from negative sampling"
+        ],
+        "implementations": [
+          "/examples/word2vec-numpy.py"
+        ],
+        "exercises": [
+          "For CBOW with context [tea, hot, tea], gradient [3, 6] reaches the mean. What is the input gradient for tea?",
+          "A negative sample has dot product zero. What is its derivative with respect to that score?",
+          "A full softmax predicts one neighbor from one center. Which independent input-table rows receive lookup gradients?"
+        ],
+        "projects": [
+          "skipgram"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": []
+      }
+    ]
+  },
+  {
+    "module": 13,
+    "title": "RECURRENT NEURAL NETWORKS",
+    "topics": [
+      "Sequential data",
+      "Why standard feedforward networks struggle with sequences",
+      "Autoregressive modeling",
+      "Hidden states",
+      "Memory",
+      "Parameter sharing through time",
+      "Unrolling RNNs",
+      "Input-to-hidden weights",
+      "Hidden-to-hidden weights",
+      "Hidden-to-output weights",
+      "Many-to-one",
+      "One-to-many",
+      "Many-to-many",
+      "Bidirectional RNNs",
+      "Stacked RNNs",
+      "Character-level language modeling",
+      "Teacher forcing",
+      "Sequence prediction",
+      "Sampling strategies"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "rnn",
+        "module": 13,
+        "title": "A recurrent network, one step at a time",
+        "summary": "Turn three weather observations into three forecasts and see exactly how one number carries information forward.",
+        "prerequisites": [
+          "backprop",
+          "softmax"
+        ],
+        "order": 1,
+        "minutes": 14,
+        "difficulty": "Intermediate",
+        "labs": [
+          9
+        ],
+        "chapter": "13.1",
+        "content": "content/rnn.md",
+        "objectives": [
+          "Unroll a sequence into copies of the same function.",
+          "Track each matrix shape and intermediate value.",
+          "Distinguish training on observed prefixes from generating new sequences."
+        ],
+        "implementations": [
+          "/examples/rnn-pure-python.py",
+          "/examples/rnn-numpy.py",
+          "/examples/rnn-pytorch.py",
+          "/examples/rnn-keras.py"
+        ],
+        "exercises": [
+          "Replace the first sun by rain. Which hidden states can change?",
+          "Keep the same model but double the sequence length. What happens to the count of trainable scalars?",
+          "Why keep the maximum subtraction in softmax?"
+        ],
+        "projects": [
+          "character-rnn",
+          "rnn-generator"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "bptt"
+        ]
+      }
+    ]
+  },
+  {
+    "module": 14,
+    "title": "BACKPROPAGATION THROUGH TIME",
+    "topics": [
+      "Why ordinary backpropagation extends across time",
+      "Computational graph unrolling",
+      "Immediate loss contributions",
+      "Future loss contributions",
+      "Shared parameter gradients",
+      "Recursive hidden-state gradients",
+      "Gradient accumulation across time",
+      "Full BPTT",
+      "Truncated BPTT",
+      "Vanishing gradients",
+      "Exploding gradients",
+      "Gradient clipping",
+      "Spectral and Jacobian product intuition",
+      "What is being calculated?",
+      "What scalar objective is being differentiated?",
+      "Which chain rule is being applied?",
+      "Why is multiplication required?",
+      "Why is addition required?",
+      "Why is an outer product required?",
+      "Why is a transpose required?",
+      "Why is tanh differentiated?",
+      "Why do we accumulate using +=?",
+      "What are the input and output dimensions?",
+      "What are the actual numerical values?",
+      "How does this affect earlier time steps?"
+    ],
+    "assessment": [
+      "merge",
+      "detach"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "bptt",
+        "module": 14,
+        "title": "Backpropagation through time",
+        "summary": "Follow a later forecast into an earlier memory. Compute every shared weight gradient by hand, then check it numerically.",
+        "prerequisites": [
+          "rnn"
+        ],
+        "order": 1,
+        "minutes": 21,
+        "difficulty": "Intermediate",
+        "labs": [
+          10
+        ],
+        "chapter": "14.1",
+        "content": "content/bptt.md",
+        "objectives": [
+          "Separate the immediate and future contributions to a state.",
+          "Derive the reverse loop and audit every shape.",
+          "Diagnose missing, vanishing and exploding gradients.",
+          "Check a truncated gradient by holding boundary states fixed."
+        ],
+        "implementations": [
+          "/examples/bptt-pure-python.py",
+          "/examples/bptt-numpy.py",
+          "/examples/bptt-pytorch.py",
+          "/examples/bptt-keras.py"
+        ],
+        "exercises": [
+          "At step two the immediate contribution is −1.128853. The future contributes +0.933473. What enters the tanh backward rule?",
+          "Why is the first local contribution to dWhh zero?",
+          "A programmer replaces dWxh += da @ x.T by assignment. Which value remains after this reverse loop?",
+          "Day three reads a detached h₂. Which test checks this truncated dWhh?",
+          "With zero states and Whh = 2, the last loss sends a gradient of 128 to h₁. What does this imply for dWhh?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "lstm",
+          "gru",
+          "seq2seq"
+        ]
+      }
+    ]
+  },
+  {
+    "module": 15,
+    "title": "LONG SHORT-TERM MEMORY NETWORKS",
+    "topics": [
+      "Why vanilla RNNs struggle with long dependencies",
+      "Motivation behind LSTM",
+      "Cell state",
+      "Hidden state",
+      "Forget gate",
+      "Input gate",
+      "Candidate cell state",
+      "Output gate",
+      "Sigmoid gating",
+      "Tanh transformations",
+      "Element-wise multiplication",
+      "Additive memory updates",
+      "Information pathways",
+      "Long-term gradient flow",
+      "Stacked LSTMs",
+      "Bidirectional LSTMs",
+      "Peephole connections",
+      "Limitations of LSTM",
+      "Hidden state",
+      "Output gate",
+      "Cell state",
+      "Forget gate",
+      "Input gate",
+      "Candidate state",
+      "Previous cell state",
+      "Previous hidden state",
+      "Input vector",
+      "Every weight matrix",
+      "Every bias vector"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "lstm",
+        "module": 15,
+        "title": "LSTM cells and the path through memory",
+        "summary": "Build separate controls for keeping, writing and exposing memory, then reverse every route through a cell.",
+        "prerequisites": [
+          "bptt"
+        ],
+        "order": 1,
+        "minutes": 12,
+        "difficulty": "Intermediate",
+        "labs": [
+          11
+        ],
+        "chapter": "15.1",
+        "content": "content/lstm.md",
+        "objectives": [
+          "Distinguish the cell state from its visible output.",
+          "Compute a gated memory update with scalar weights.",
+          "Accumulate hidden and cell gradients through several steps."
+        ],
+        "implementations": [
+          "/examples/lstm-pure-python.py",
+          "/examples/lstm-numpy.py",
+          "/examples/lstm-pytorch.py",
+          "/examples/lstm-keras.py"
+        ],
+        "exercises": [
+          "The previous memory is 4. The forget gate is 0.75 and the input gate is 0.2 with candidate −0.5. What is the new memory?",
+          "The visible output receives zero gradient, but the future cell sends 2 back. With forget gate 0.8, what passes to the old cell along the direct edge?"
+        ],
+        "projects": [
+          "negation-lstm",
+          "forecast-lstm"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": []
+      }
+    ]
+  },
+  {
+    "module": 16,
+    "title": "GATED RECURRENT UNITS",
+    "topics": [
+      "Motivation",
+      "Reset gate",
+      "Update gate",
+      "Candidate hidden state",
+      "Hidden-state update",
+      "Complete forward propagation",
+      "Complete backward propagation",
+      "GRU implementation variants",
+      "Framework convention differences",
+      "RNN versus LSTM versus GRU",
+      "Parameter counts",
+      "Computational cost",
+      "Experimental comparison"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "gru",
+        "module": 16,
+        "title": "GRUs and two ways to reset memory",
+        "summary": "Combine a retained state and a fresh candidate, then test which side of the matrix the reset gate belongs on.",
+        "prerequisites": [
+          "bptt"
+        ],
+        "order": 1,
+        "minutes": 11,
+        "difficulty": "Intermediate",
+        "labs": [
+          12
+        ],
+        "chapter": "16.1",
+        "content": "content/gru.md",
+        "objectives": [
+          "Calculate the two gates and candidate by hand.",
+          "Reverse the direct and gated paths.",
+          "Compare parameter counts under explicit bias conventions."
+        ],
+        "implementations": [
+          "/examples/gru-pure-python.py",
+          "/examples/gru-numpy.py",
+          "/examples/gru-pytorch.py",
+          "/examples/gru-keras.py"
+        ],
+        "exercises": [
+          "With a keep fraction of 0.9, an old state of 2 and a candidate of −1, what does this lesson's update produce?",
+          "If the old state is zero, which first-step gate has zero gradient in the reset-before variant?"
+        ],
+        "projects": [
+          "pulse-gru"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": []
+      }
+    ]
+  },
+  {
+    "module": 17,
+    "title": "SEQUENCE-TO-SEQUENCE MODELS",
+    "topics": [
+      "Encoder-decoder architecture",
+      "Context vectors",
+      "Variable-length input and output",
+      "Teacher forcing",
+      "Training versus inference",
+      "Greedy decoding",
+      "Beam search",
+      "Exposure bias",
+      "Information bottleneck",
+      "Machine translation",
+      "Sequence-to-sequence backpropagation",
+      "Motivation for attention"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "seq2seq",
+        "module": 17,
+        "title": "Learn to reverse a message",
+        "summary": "Pass the last state of one recurrent network to another and compare reading the answers with generating them.",
+        "prerequisites": [
+          "bptt"
+        ],
+        "order": 1,
+        "minutes": 8,
+        "difficulty": "Intermediate",
+        "labs": [],
+        "chapter": "17.1",
+        "content": "content/seq2seq.md",
+        "objectives": [
+          "Separate source length from output length.",
+          "Trace gradients across the boundary between two recurrent networks.",
+          "Identify what a low teacher-forced loss can hide."
+        ],
+        "implementations": [
+          "/examples/seq2seq-numpy.py"
+        ],
+        "exercises": [
+          "What does the decoder receive at its second step when training on source AB and target BA?",
+          "The decoder trains well but none of the encoder weights change. Which bug could explain this?"
+        ],
+        "projects": [
+          "reverse-sequence",
+          "toy-translation"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": []
+      }
+    ]
+  },
+  {
+    "module": 18,
+    "title": "ATTENTION — FIRST PRINCIPLES",
+    "topics": [
+      "Why attention was invented",
+      "Limitations of fixed context vectors",
+      "Alignment",
+      "Query",
+      "Key",
+      "Value",
+      "Similarity scores",
+      "Dot-product attention",
+      "Additive attention",
+      "Multiplicative attention",
+      "Scaled dot-product attention",
+      "Softmax normalization",
+      "Weighted sums",
+      "Self-attention",
+      "Cross-attention",
+      "Causal attention",
+      "Padding masks",
+      "Attention matrices",
+      "Attention visualization",
+      "Why QK transpose is used",
+      "Why scaling is required",
+      "Why softmax is applied row-wise",
+      "Why attention weights multiply values",
+      "How dimensions change",
+      "How masking changes computation",
+      "V",
+      "Attention probabilities",
+      "Softmax inputs",
+      "Attention logits",
+      "Q",
+      "K",
+      "Input embeddings",
+      "Query projection weights",
+      "Key projection weights",
+      "Value projection weights"
+    ],
+    "assessment": [
+      "mask",
+      "shift"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "attention",
+        "module": 18,
+        "title": "Scaled dot-product attention",
+        "summary": "Give each token its own mixture of context, then follow a single output coordinate back through every projection.",
+        "prerequisites": [
+          "backprop",
+          "softmax"
+        ],
+        "order": 1,
+        "minutes": 22,
+        "difficulty": "Advanced",
+        "labs": [
+          14
+        ],
+        "chapter": "18.1",
+        "content": "content/attention.md",
+        "objectives": [
+          "Construct and normalize a three-token attention map.",
+          "Explain the square root, row axis and mask order.",
+          "Derive all input and projection gradients without storing a softmax Jacobian."
+        ],
+        "implementations": [
+          "/examples/attention-pure-python.py",
+          "/examples/attention-numpy.py",
+          "/examples/attention-pytorch.py",
+          "/examples/attention-keras.py"
+        ],
+        "exercises": [
+          "With four queries, six keys and key width eight, what is the score shape?",
+          "A causal mask lets the first query see only itself. What is its derivative with respect to its one allowed score?",
+          "Every value vector is identical. What happens to the loss gradient through the attention scores if the loss depends only on the mixture?",
+          "Red occurs twice. Its two first-feature input derivatives are 0.569397 and 0.457207 for one scalar probe. Which slope should a centered difference on the shared embedding entry recover?",
+          "The probe is −0.4 and its derivative with respect to one weight is 0.3. What derivative should a training loop minimizing half the squared probe report?"
+        ],
+        "projects": [
+          "align"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "transformer",
+          "language",
+          "patches"
+        ]
+      }
+    ]
+  },
+  {
+    "module": 19,
+    "title": "TRANSFORMERS — COMPLETE MASTERCLASS",
+    "topics": [
+      "Historical motivation",
+      "Attention Is All You Need",
+      "Removing recurrence",
+      "Parallel sequence processing",
+      "Token embeddings",
+      "Positional information",
+      "Sinusoidal positional encodings",
+      "Learned positional embeddings",
+      "Rotary positional embeddings",
+      "Relative positional information",
+      "Queries, keys and values",
+      "Multi-head attention",
+      "Head splitting",
+      "Head concatenation",
+      "Output projections",
+      "Feedforward blocks",
+      "GELU",
+      "SwiGLU",
+      "Residual connections",
+      "Layer normalization",
+      "RMS normalization",
+      "Pre-normalization",
+      "Post-normalization",
+      "Encoder blocks",
+      "Decoder blocks",
+      "Encoder-decoder attention",
+      "Causal masking",
+      "Padding masks",
+      "Output projection",
+      "Vocabulary logits",
+      "Weight tying",
+      "Language modeling loss",
+      "Autoregressive generation",
+      "Training versus inference",
+      "KV caching",
+      "Computational complexity",
+      "Memory complexity",
+      "Context window",
+      "Long-context limitations",
+      "Single-head self-attention",
+      "Multi-head attention",
+      "Positional encoding",
+      "Transformer feedforward network",
+      "Residual connections",
+      "Layer normalization",
+      "Encoder architecture",
+      "Decoder architecture",
+      "Encoder-decoder architecture",
+      "Decoder-only architecture",
+      "Complete Transformer forward pass",
+      "Complete Transformer backward pass",
+      "Transformer training",
+      "Transformer inference",
+      "Transformer optimization"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "transformer",
+        "module": 19,
+        "title": "Inside a tiny Transformer",
+        "summary": "Follow three tokens through a causal block, from learned positions to a distribution over the next word.",
+        "prerequisites": [
+          "attention"
+        ],
+        "order": 1,
+        "minutes": 12,
+        "difficulty": "Advanced",
+        "labs": [
+          15,
+          16,
+          17,
+          22
+        ],
+        "chapter": "19.1",
+        "content": "content/transformer.md",
+        "objectives": [
+          "Distinguish an encoder, a decoder and a decoder-only language model.",
+          "Trace a normalized residual block numerically.",
+          "Audit head dimensions and compare training with generation."
+        ],
+        "implementations": [
+          "/examples/transformer-pure-python.py"
+        ],
+        "exercises": [
+          "A model splits 48 features evenly across six heads. With ten tokens, what is the shape of the concatenated context?",
+          "Which change must leave the first two logits rows unchanged in this example?",
+          "Why do repeated copies of 'we' have different input rows?"
+        ],
+        "projects": [
+          "encoder",
+          "decoder",
+          "masked-lm"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "transformer-gradients"
+        ]
+      }
+    ]
+  },
+  {
+    "module": 20,
+    "title": "TRANSFORMER BACKPROPAGATION",
+    "topics": [
+      "Language modeling loss gradients",
+      "Output projection gradients",
+      "Tied embedding gradients",
+      "Residual gradient splitting",
+      "Layer normalization gradients",
+      "RMSNorm gradients",
+      "Feedforward gradients",
+      "GELU gradients",
+      "Attention output gradients",
+      "Multi-head attention gradients",
+      "QKV projection gradients",
+      "Positional embedding gradients",
+      "Token embedding gradients",
+      "Masking gradients",
+      "Gradient accumulation across residual pathways",
+      "Backpropagation through stacked blocks",
+      "Gradient checking for a miniature Transformer"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "transformer-gradients",
+        "module": 20,
+        "title": "Differentiate a complete Transformer block",
+        "summary": "Derive layer normalization and follow the tied embedding, attention and residual gradients into one manual NumPy update.",
+        "prerequisites": [
+          "transformer"
+        ],
+        "order": 1,
+        "minutes": 13,
+        "difficulty": "Advanced",
+        "labs": [],
+        "chapter": "20.1",
+        "content": "content/transformer-gradients.md",
+        "objectives": [
+          "Reverse a masked language prediction graph from a scalar loss.",
+          "Explain why layer normalization couples all features.",
+          "Check a repeated lookup and tied output weight against automatic differentiation."
+        ],
+        "implementations": [
+          "/examples/transformer-gradients-numpy.py",
+          "/examples/transformer-gradients-pytorch.py",
+          "/examples/transformer-gradients-keras.py"
+        ],
+        "exercises": [
+          "Word ID 0 appears at positions 1 and 3. Which contributions belong to its tied table row?",
+          "Why does one feature's loss gradient depend on other features during layer normalization?",
+          "Two residual sublayers run consecutively. What enters the earlier sublayer's reverse pass?"
+        ],
+        "projects": [
+          "mini-gpt"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": []
+      }
+    ]
+  },
+  {
+    "module": 21,
+    "title": "MODERN LANGUAGE MODELS",
+    "topics": [
+      "Language modeling objectives",
+      "Next-token prediction",
+      "Masked language modeling",
+      "GPT architecture",
+      "BERT architecture",
+      "T5 architecture",
+      "Encoder-only models",
+      "Decoder-only models",
+      "Encoder-decoder models",
+      "Pretraining",
+      "Fine-tuning",
+      "Transfer learning",
+      "Instruction tuning",
+      "Preference optimization overview",
+      "RLHF concepts",
+      "Direct Preference Optimization",
+      "LoRA",
+      "QLoRA concepts",
+      "Quantization",
+      "Temperature",
+      "Top-k sampling",
+      "Top-p sampling",
+      "Beam search",
+      "Perplexity",
+      "Hallucinations",
+      "Retrieval-augmented generation",
+      "Mixture of Experts",
+      "Grouped-query attention",
+      "Multi-query attention",
+      "FlashAttention concepts",
+      "Scaling laws",
+      "Evaluation and limitations"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "language",
+        "module": 21,
+        "title": "From a next-token score to a sentence",
+        "summary": "Shift the labels, measure surprise and change generation without changing a model’s weights.",
+        "prerequisites": [
+          "attention",
+          "softmax",
+          "tokens"
+        ],
+        "order": 1,
+        "minutes": 7,
+        "difficulty": "Advanced",
+        "labs": [
+          18
+        ],
+        "chapter": "21.1",
+        "content": "content/language.md",
+        "objectives": [
+          "Distinguish training from autoregressive sampling",
+          "Compute perplexity and temperature effects"
+        ],
+        "implementations": [
+          "/examples/language-numpy.py"
+        ],
+        "exercises": [
+          "A model assigns the two correct tokens probabilities 1/2 and 1/8. What is perplexity?",
+          "Why mask the upper triangle while training on a complete sentence?"
+        ],
+        "projects": [
+          "retrieve"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": []
+      }
+    ]
+  },
+  {
+    "module": 22,
+    "title": "AUTOENCODERS",
+    "topics": [
+      "Representation learning",
+      "Encoder and decoder",
+      "Bottleneck",
+      "Reconstruction loss",
+      "Undercomplete autoencoders",
+      "Sparse autoencoders",
+      "Denoising autoencoders",
+      "Latent spaces",
+      "Complete backpropagation",
+      "Image reconstruction",
+      "Dimensionality reduction"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "autoencoder",
+        "module": 22,
+        "title": "Learning to compress by reconstruction",
+        "summary": "Give a network less room than it needs to copy its input, then inspect what survives.",
+        "prerequisites": [
+          "backprop"
+        ],
+        "order": 1,
+        "minutes": 5,
+        "difficulty": "Advanced",
+        "labs": [
+          19
+        ],
+        "chapter": "22.1",
+        "content": "content/autoencoder.md",
+        "objectives": [
+          "Build a one-number code",
+          "Backpropagate through an encoder and decoder"
+        ],
+        "implementations": [
+          "/examples/autoencoder-numpy.py"
+        ],
+        "exercises": [
+          "A decoder predicts [4, 6] for target [3, 6] from a scalar code. Its weights are [2, 3]. What is the code gradient for half squared error?"
+        ],
+        "projects": [
+          "clean-patches"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "vae"
+        ]
+      }
+    ]
+  },
+  {
+    "module": 23,
+    "title": "VARIATIONAL AUTOENCODERS",
+    "topics": [
+      "Generative modeling",
+      "Probabilistic latent variables",
+      "Prior and posterior",
+      "Approximate inference",
+      "Evidence lower bound",
+      "ELBO derivation",
+      "Reconstruction objective",
+      "KL divergence",
+      "Reparameterization trick",
+      "Why sampling complicates gradients",
+      "Backpropagation through reparameterization",
+      "Latent interpolation",
+      "Posterior collapse",
+      "Complete VAE implementation"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "vae",
+        "module": 23,
+        "title": "How to differentiate a random code",
+        "summary": "Learn a distribution for each observation and move the randomness outside the trainable calculation.",
+        "prerequisites": [
+          "autoencoder",
+          "information"
+        ],
+        "order": 1,
+        "minutes": 7,
+        "difficulty": "Advanced",
+        "labs": [],
+        "chapter": "23.1",
+        "content": "content/vae.md",
+        "objectives": [
+          "Derive the variational lower bound",
+          "Differentiate a Gaussian sample and its regularizer"
+        ],
+        "implementations": [
+          "/examples/vae-numpy.py"
+        ],
+        "exercises": [
+          "Keep the sampled noise fixed at −2. If σ rises from 0.5 to 0.6 with μ unchanged, what happens to z?",
+          "Which encoder has zero KL cost against a standard normal?"
+        ],
+        "projects": [
+          "latent"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "diffusion"
+        ]
+      }
+    ]
+  },
+  {
+    "module": 24,
+    "title": "GENERATIVE ADVERSARIAL NETWORKS",
+    "topics": [
+      "Generator",
+      "Discriminator",
+      "Adversarial training",
+      "Minimax objective",
+      "Non-saturating generator loss",
+      "Generator gradients",
+      "Discriminator gradients",
+      "Alternating optimization",
+      "Mode collapse",
+      "Training instability",
+      "DCGAN",
+      "Conditional GAN",
+      "Wasserstein GAN concepts",
+      "Gradient penalties",
+      "GAN evaluation"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "gan",
+        "module": 24,
+        "title": "Learning from a changing critic",
+        "summary": "Use a classifier as a source of derivatives for a generator, then separate the two updates.",
+        "prerequisites": [
+          "logistic",
+          "backprop"
+        ],
+        "order": 1,
+        "minutes": 5,
+        "difficulty": "Advanced",
+        "labs": [],
+        "chapter": "24.1",
+        "content": "content/gan.md",
+        "objectives": [
+          "Compute the two adversarial gradients",
+          "Explain a weak generator signal and mode collapse"
+        ],
+        "implementations": [
+          "/examples/gan-numpy.py"
+        ],
+        "exercises": [
+          "For a fake sample scored with probability 0.01, what is the derivative of −log D with respect to its logit?"
+        ],
+        "projects": [
+          "adversaries"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": []
+      }
+    ]
+  },
+  {
+    "module": 25,
+    "title": "DIFFUSION MODELS — EXTENSIVE MASTERCLASS",
+    "topics": [
+      "What generative modeling means",
+      "Why generating data is difficult",
+      "Learning probability distributions",
+      "Gaussian noise",
+      "Random processes",
+      "Markov chains",
+      "Forward diffusion",
+      "Reverse diffusion",
+      "Denoising",
+      "Noise schedules",
+      "Variance schedules",
+      "Alpha",
+      "Beta",
+      "Cumulative alpha",
+      "Reparameterization",
+      "Closed-form forward sampling",
+      "Conditional probability",
+      "Reverse posterior distribution",
+      "Variational lower bound",
+      "DDPM",
+      "DDIM",
+      "Epsilon prediction",
+      "Clean sample prediction",
+      "Velocity prediction",
+      "Score matching",
+      "Denoising score matching",
+      "Stochastic differential equation intuition",
+      "Probability flow ODE intuition",
+      "Sampling algorithms",
+      "Class conditioning",
+      "Classifier guidance",
+      "Classifier-free guidance",
+      "U-Net architecture",
+      "Time embeddings",
+      "Sinusoidal timestep embeddings",
+      "Residual blocks",
+      "Attention in diffusion",
+      "Cross-attention conditioning",
+      "Text-conditioned generation",
+      "Latent diffusion",
+      "VAE role in latent diffusion",
+      "Stable Diffusion architecture concepts",
+      "Diffusion Transformers",
+      "Flow matching introduction",
+      "Training and inference differences",
+      "Sampling quality versus speed",
+      "Evaluation metrics",
+      "Where every equation comes from.",
+      "Why Gaussian noise is used.",
+      "Why square roots appear.",
+      "Why cumulative products appear.",
+      "How a noisy sample can be generated directly.",
+      "Why the network predicts noise.",
+      "How predicting noise helps recover clean data.",
+      "How the reverse process is parameterized.",
+      "Why training samples random time steps.",
+      "How gradients reach network parameters.",
+      "Which operations are differentiated during ordinary training.",
+      "Why ordinary DDPM training does not require backpropagating",
+      "A one-dimensional toy diffusion process.",
+      "A two-dimensional diffusion model.",
+      "A miniature image diffusion model.",
+      "A simple timestep-conditioned denoiser.",
+      "A small U-Net.",
+      "DDPM sampling.",
+      "DDIM sampling.",
+      "Conditional generation demonstrations."
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "diffusion",
+        "module": 25,
+        "title": "How to add exactly the right amount of noise",
+        "summary": "Build a corruption process one step at a time, then bypass the chain and train a noise predictor.",
+        "prerequisites": [
+          "vae",
+          "backprop"
+        ],
+        "order": 1,
+        "minutes": 8,
+        "difficulty": "Advanced",
+        "labs": [
+          20,
+          21
+        ],
+        "chapter": "25.1",
+        "content": "content/diffusion.md",
+        "objectives": [
+          "Derive the cumulative signal and noise coefficients",
+          "Compute the full backward pass of a time-conditioned predictor"
+        ],
+        "implementations": [
+          "/examples/diffusion-numpy.py"
+        ],
+        "exercises": [
+          "Two steps preserve 0.8 and 0.5 of the previous signal variance. What is the final noise standard deviation?",
+          "At training time, why can we skip generating earlier noisy states?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "reverse"
+        ]
+      },
+      {
+        "id": "reverse",
+        "module": 25,
+        "title": "A single step back from noise",
+        "summary": "Multiply two Gaussian curves to derive the reverse posterior and compare stochastic and deterministic steps.",
+        "prerequisites": [
+          "diffusion"
+        ],
+        "order": 2,
+        "minutes": 5,
+        "difficulty": "Advanced",
+        "labs": [],
+        "chapter": "25.2",
+        "content": "content/reverse.md",
+        "objectives": [
+          "Recover the posterior variance and mean",
+          "Distinguish DDPM from a deterministic DDIM step"
+        ],
+        "implementations": [
+          "/examples/reverse-numpy.py"
+        ],
+        "exercises": [
+          "At the final transition from t = 1 to 0, what is the posterior variance given clean data?"
+        ],
+        "projects": [
+          "points",
+          "image-noise",
+          "conditional"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": []
+      }
+    ]
+  },
+  {
+    "module": 26,
+    "title": "MODERN ARCHITECTURES",
+    "topics": [
+      "Vision Transformers",
+      "Image patches",
+      "Patch embeddings",
+      "CLIP",
+      "Contrastive learning",
+      "SimCLR",
+      "Multimodal learning",
+      "Graph neural networks",
+      "Graph convolution",
+      "Graph attention",
+      "State-space model fundamentals",
+      "Mixture of Experts",
+      "Neural architecture comparisons",
+      "Efficient inference techniques"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "patches",
+        "module": 26,
+        "title": "When an image becomes a sequence",
+        "summary": "Reshape a picture into patches and trace an image classifier’s gradient back to pixels.",
+        "prerequisites": [
+          "attention",
+          "convolution"
+        ],
+        "order": 1,
+        "minutes": 5,
+        "difficulty": "Advanced",
+        "labs": [],
+        "chapter": "26.1",
+        "content": "content/patches.md",
+        "objectives": [
+          "Count patch tokens and parameters",
+          "Reverse the patch embedding map"
+        ],
+        "implementations": [
+          "/examples/patches-numpy.py"
+        ],
+        "exercises": [
+          "Halving patch width and height on a fixed image changes the number of pairwise patch scores by what factor?"
+        ],
+        "projects": [
+          "patch-classifier"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": []
+      }
+    ]
+  },
+  {
+    "module": 27,
+    "title": "PRACTICAL DEEP LEARNING ENGINEERING",
+    "topics": [
+      "Dataset preparation",
+      "Data loaders",
+      "Data leakage",
+      "Train-validation-test splits",
+      "Class imbalance",
+      "Feature normalization",
+      "Evaluation metrics",
+      "Accuracy",
+      "Precision",
+      "Recall",
+      "F1 score",
+      "Confusion matrix",
+      "ROC-AUC",
+      "Precision-recall curves",
+      "Experiment tracking",
+      "Model checkpointing",
+      "Debugging training failures",
+      "NaN gradients",
+      "Memory management",
+      "GPU fundamentals",
+      "Mixed precision",
+      "Gradient accumulation",
+      "Distributed training concepts",
+      "Model serialization",
+      "ONNX fundamentals",
+      "Model serving",
+      "Inference optimization",
+      "Monitoring",
+      "Responsible AI",
+      "Reproducibility"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "evaluation",
+        "module": 27,
+        "title": "When accuracy hides the mistakes",
+        "summary": "Choose an evaluation rule for a rare event, diagnose leakage and test a decision threshold.",
+        "prerequisites": [
+          "generalization",
+          "logistic"
+        ],
+        "order": 1,
+        "minutes": 6,
+        "difficulty": "Advanced",
+        "labs": [],
+        "chapter": "27.1",
+        "content": "content/evaluation.md",
+        "objectives": [
+          "Calculate precision, recall and F1",
+          "Design a split that simulates use"
+        ],
+        "implementations": [
+          "/examples/evaluation-numpy.py"
+        ],
+        "exercises": [
+          "Out of 40 alerts, 10 are real. There are 20 real incidents in total. What are precision and recall?",
+          "A scaler used the mean of every example before splitting. Which repair works?"
+        ],
+        "projects": [
+          "pipeline"
+        ],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": [
+          "research"
+        ]
+      }
+    ]
+  },
+  {
+    "module": 28,
+    "title": "RESEARCH AND INDEPENDENT LEARNING",
+    "topics": [
+      "How to read a research paper",
+      "Understanding abstracts",
+      "Understanding mathematical notation",
+      "Identifying research contributions",
+      "Reading architecture diagrams",
+      "Reproducing experiments",
+      "Baseline comparisons",
+      "Ablation studies",
+      "Evaluating research claims",
+      "Finding implementation differences",
+      "Designing independent experiments",
+      "Writing technical reports",
+      "Developing research intuition"
+    ],
+    "scope": "Planned syllabus. See linked lessons for published coverage.",
+    "lessons": [
+      {
+        "id": "research",
+        "module": 28,
+        "title": "Turn a paper into a testable claim",
+        "summary": "Separate a proposed mechanism from the evidence that it helped.",
+        "prerequisites": [
+          "evaluation",
+          "backprop"
+        ],
+        "order": 1,
+        "minutes": 4,
+        "difficulty": "Advanced",
+        "labs": [],
+        "chapter": "28.1",
+        "content": "content/research.md",
+        "objectives": [
+          "Write a falsifiable prediction",
+          "Design an ablation with a matched baseline"
+        ],
+        "implementations": [],
+        "exercises": [
+          "An improved network trains twice as long and adds a shortcut. Which control isolates the shortcut at the longer budget?"
+        ],
+        "projects": [],
+        "status": "Implemented",
+        "verification": "Build validation only. See IMPLEMENTATION_STATUS.md for execution evidence.",
+        "next": []
+      }
+    ]
+  }
+]

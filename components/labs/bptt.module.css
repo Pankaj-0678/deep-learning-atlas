@@ -1,0 +1,26 @@
+.bars {
+  display: grid;
+  gap: 6px;
+}
+.bar {
+  display: grid;
+  grid-template-columns: 5ch minmax(0, 1fr) 9ch;
+  align-items: center;
+  gap: 10px;
+  font:
+    500 13px var(--mono),
+    monospace;
+}
+.bar > :last-child {
+  text-align: right;
+}
+.track,
+.track > span {
+  display: block;
+  height: 9px;
+  border-radius: 6px;
+  background: var(--soft);
+}
+.track > span {
+  background: var(--curve);
+}
